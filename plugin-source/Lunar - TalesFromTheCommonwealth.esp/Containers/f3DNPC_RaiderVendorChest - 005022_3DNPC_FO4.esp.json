@@ -1,0 +1,59 @@
+{
+  "FormKey": "005022:3DNPC_FO4.esp",
+  "EditorID": "f3DNPC_RaiderVendorChest",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Locker"
+  },
+  "Model": {
+    "File": "Markers\\EditorMarkers\\ContainerMarker.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Items": [
+    {
+      "Item": {
+        "Item": "09C2AF:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "09C2B7:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "1338E8:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "00E634:3DNPC_FO4.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "00E639:3DNPC_FO4.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "00E63C:3DNPC_FO4.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "00E63E:3DNPC_FO4.esp",
+        "Count": 1
+      }
+    }
+  ],
+  "Flags": [
+    "Respawns"
+  ]
+}

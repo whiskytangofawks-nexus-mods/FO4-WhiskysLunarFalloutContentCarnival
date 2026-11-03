@@ -1,0 +1,51 @@
+{
+  "FormKey": "00012C:ccOTMFO4001-Remnants.esl",
+  "VersionControl": 12460,
+  "EditorID": "ccOTMFO4001_EnclaveCrateAmmoPlasma01",
+  "ObjectBounds": {
+    "First": "-23, -54, 0",
+    "Second": "23, 54, 32"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Ammunition Box"
+  },
+  "Model": {
+    "File": "CreationClub\\OTMFO4001\\SetDressing\\Enclave\\EnclaveCrate01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Items": [
+    {
+      "Item": {
+        "Item": "0585A7:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "06D4A3:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "0CFC90:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "24627F:Fallout4.esm",
+        "Count": 2
+      }
+    }
+  ],
+  "Flags": [
+    "Respawns"
+  ],
+  "Keywords": [
+    "184462:Fallout4.esm"
+  ],
+  "OpenSound": "00020F:ccOTMFO4001-Remnants.esl",
+  "CloseSound": "000210:ccOTMFO4001-Remnants.esl"
+}

@@ -1,0 +1,72 @@
+{
+  "FormKey": "000F9B:RM_Mannequin_Raiders.esp",
+  "MajorRecordFlagsRaw": 1073741824,
+  "VersionControl": 10365,
+  "EditorID": "RM_MR_Hand_Sword",
+  "Fallout4MajorRecordFlags": [
+    "0x40000000"
+  ],
+  "ObjectBounds": {
+    "First": "-4, -11, -5",
+    "Second": "4, 70, 6"
+  },
+  "PreviewTransform": "020D51:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Mannequin Arm Club"
+  },
+  "Model": {
+    "File": "RedMar_Mannequin_Raiders\\RM_MR_Hand_Sword.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "EquipmentType": "013F42:Fallout4.esm",
+  "AlternateBlockMaterial": "0774C1:Fallout4.esm",
+  "Keywords": [
+    "0A7C45:Fallout4.esm",
+    "04A0A5:Fallout4.esm",
+    "0F4AEA:Fallout4.esm",
+    "10C89B:Fallout4.esm",
+    "1C9E79:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InstanceNaming": "0B9738:Fallout4.esm",
+  "AttachParentSlots": [
+    "1E32C8:Fallout4.esm"
+  ],
+  "FirstPersonModel": {
+    "File": "RedMar_Mannequin_Raiders\\RM_MR_Hand_Sword.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Speed": 1.0,
+  "ReloadSpeed": 1.0,
+  "Reach": 1.0,
+  "MaxRange": 10.0,
+  "DamageOutOfRangeMult": -1.0,
+  "OnHit": "ExplodeOnly",
+  "Flags": [
+    "CritEffectOnDeath"
+  ],
+  "AnimationType": "TwoHandSword",
+  "SecondaryDamage": -107374180.0,
+  "Weight": 6.0,
+  "Value": 25,
+  "BaseDamage": 23,
+  "SoundLevel": "Quiet",
+  "AttackSound": "094307:Fallout4.esm",
+  "EquipSound": "094305:Fallout4.esm",
+  "UnequipSound": "1526AC:Fallout4.esm",
+  "AnimationAttackSeconds": 1.7641119,
+  "ActionPointCost": 35.0,
+  "Stagger": "Medium",
+  "Unknown3": 2139095039,
+  "CritDamageMult": 2.0,
+  "CritChargeBonus": 1.0,
+  "ImpactDataSet": "094303:Fallout4.esm",
+  "MeleeSpeed": "Slow",
+  "MajorFlags": [
+    "0x40000000"
+  ]
+}

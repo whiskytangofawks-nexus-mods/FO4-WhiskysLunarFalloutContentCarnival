@@ -1,0 +1,53 @@
+{
+  "FormKey": "000FD8:RM_Mannequin_Raiders.esp",
+  "VersionControl": 10364,
+  "EditorID": "RM_MR_LCharCultistFaces",
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000FD2:RM_Mannequin_Raiders.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000FD3:RM_Mannequin_Raiders.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000FD4:RM_Mannequin_Raiders.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000FD5:RM_Mannequin_Raiders.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000FD6:RM_Mannequin_Raiders.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000FD7:RM_Mannequin_Raiders.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

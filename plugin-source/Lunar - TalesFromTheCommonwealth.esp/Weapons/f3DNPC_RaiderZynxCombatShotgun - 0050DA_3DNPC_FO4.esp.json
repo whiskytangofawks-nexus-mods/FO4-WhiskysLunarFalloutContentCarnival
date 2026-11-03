@@ -1,0 +1,133 @@
+{
+  "FormKey": "0050DA:3DNPC_FO4.esp",
+  "MajorRecordFlagsRaw": 1073741824,
+  "EditorID": "f3DNPC_RaiderZynxCombatShotgun",
+  "Fallout4MajorRecordFlags": [
+    "0x40000000"
+  ],
+  "PreviewTransform": "031C16:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Zynx's Shotgun"
+  },
+  "Model": {
+    "File": "Weapons\\HandMade\\Recievers\\DummyReciever.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "EquipmentType": "013F45:Fallout4.esm",
+  "BlockBashImpactDataSet": "123EE5:Fallout4.esm",
+  "PickUpSound": "034923:Fallout4.esm",
+  "PutDownSound": "01F5C3:Fallout4.esm",
+  "Keywords": [
+    "03ADB4:Fallout4.esm",
+    "0464EF:Fallout4.esm",
+    "04A0A1:Fallout4.esm",
+    "092A86:Fallout4.esm",
+    "0B7E8D:Fallout4.esm",
+    "0B9560:Fallout4.esm",
+    "0F4AEA:Fallout4.esm",
+    "100E48:Fallout4.esm",
+    "10C485:Fallout4.esm",
+    "1C9E78:Fallout4.esm",
+    "226454:Fallout4.esm",
+    "247F26:Fallout4.esm",
+    "24A0D7:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InstanceNaming": "2377CF:Fallout4.esm",
+  "AttachParentSlots": [
+    "024004:Fallout4.esm",
+    "0498A0:Fallout4.esm",
+    "1E32C8:Fallout4.esm",
+    "24A0D8:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Zynx's Shotgun"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "0498A1:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "186599:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1483A8:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1483BE:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1483D4:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "148422:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "04F21D:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1F1048:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "Ammo": "01F673:Fallout4.esm",
+  "Speed": 1.0,
+  "ReloadSpeed": 1.0,
+  "Reach": 1.0,
+  "MinRange": 256.0,
+  "MaxRange": 256.0,
+  "AttackDelay": 0.5,
+  "DamageOutOfRangeMult": 0.1,
+  "Flags": [
+    "CritEffectOnDeath"
+  ],
+  "Capacity": 8,
+  "AnimationType": "Gun",
+  "SecondaryDamage": 5.0,
+  "Weight": 8.0,
+  "Value": 65,
+  "BaseDamage": 62,
+  "AttackFailSound": "01DACD:Fallout4.esm",
+  "UnequipSound": "1526AC:Fallout4.esm",
+  "AccuracyBonus": 100,
+  "AnimationAttackSeconds": 0.666667,
+  "ActionPointCost": 35.0,
+  "Stagger": "Small",
+  "Unknown3": 2139095039,
+  "ExtraData": {
+    "AnimationFireSeconds": 1E-05,
+    "RumbleLeftMotorStrength": 0.9,
+    "RumbleRightMotorStrength": 0.9,
+    "RumbleDuration": 0.2,
+    "AnimationReloadSeconds": 3.20001,
+    "SightedTransitionSeconds": 0.2,
+    "NumProjectiles": 8
+  },
+  "CritDamageMult": 2.0,
+  "CritChargeBonus": 1.0,
+  "ImpactDataSet": "004B37:Fallout4.esm",
+  "NpcAddAmmoList": "0E0304:Fallout4.esm",
+  "AimModel": "19967C:Fallout4.esm",
+  "Zoom": "04B246:Fallout4.esm",
+  "MajorFlags": [
+    "0x40000000"
+  ]
+}

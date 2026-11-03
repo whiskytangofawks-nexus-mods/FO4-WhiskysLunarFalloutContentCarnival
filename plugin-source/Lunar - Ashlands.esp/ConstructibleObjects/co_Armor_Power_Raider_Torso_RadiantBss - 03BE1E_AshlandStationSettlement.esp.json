@@ -1,0 +1,28 @@
+{
+  "FormKey": "03BE1E:AshlandStationSettlement.esp",
+  "EditorID": "co_Armor_Power_Raider_Torso_RadiantBss",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 8
+    },
+    {
+      "Component": "000801:Lunar - PowerArmorRepairReqs.esp",
+      "Count": 2
+    },
+    {
+      "Component": "01FAB3:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "002189:AshlandStationSettlement.esp",
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

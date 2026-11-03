@@ -1,0 +1,27 @@
+{
+  "FormKey": "000136:ccOTMFO4001-Remnants.esl",
+  "VersionControl": 12460,
+  "EditorID": "ccOTMFO4001_LL_EnclaveCrate_StandardWeapons",
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "00003B:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 23,
+        "Reference": "00003C:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    }
+  ],
+  "EpicLootChance": "03F1E4:Fallout4.esm"
+}

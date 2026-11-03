@@ -1,0 +1,56 @@
+{
+  "FormKey": "000494:ccOTMFO4001-Remnants.esl",
+  "VersionControl": 12460,
+  "EditorID": "ccOTMFO4001_LCharEnclaveSoldierPowerArmor",
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "00001F:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 25,
+        "Reference": "000020:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 33,
+        "Reference": "000021:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 45,
+        "Reference": "000022:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 60,
+        "Reference": "000023:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 75,
+        "Reference": "00048E:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 100,
+        "Reference": "000026:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    }
+  ]
+}

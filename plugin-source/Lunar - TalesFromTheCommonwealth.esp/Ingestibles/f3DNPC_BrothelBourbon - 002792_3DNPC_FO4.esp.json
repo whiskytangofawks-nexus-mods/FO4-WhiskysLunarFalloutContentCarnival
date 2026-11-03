@@ -1,0 +1,84 @@
+{
+  "FormKey": "002792:3DNPC_FO4.esp",
+  "EditorID": "f3DNPC_BrothelBourbon",
+  "ObjectBounds": {
+    "First": "-3, -3, 0",
+    "Second": "3, 3, 25"
+  },
+  "PreviewTransform": "2495EC:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Widow Jane 8 Year Bourbon"
+  },
+  "Keywords": [
+    "07956D:Fallout4.esm",
+    "0F4AEC:Fallout4.esm",
+    "10C416:Fallout4.esm"
+  ],
+  "Model": {
+    "File": "3dnpc\\3dnpcBottleWidowJane01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "PickUpSound": "0AE46B:Fallout4.esm",
+  "PutDownSound": "0AE46C:Fallout4.esm",
+  "CraftingSound": "113875:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Weight": 1.0,
+  "Value": 26,
+  "Flags": [
+    "NoAutoCalc",
+    "FoodItem"
+  ],
+  "Addiction": "03E061:Fallout4.esm",
+  "AddictionChance": 0.05,
+  "ConsumeSound": "09CB61:Fallout4.esm",
+  "AddictionName": {
+    "TargetLanguage": "English",
+    "Value": "Alcohol"
+  },
+  "Effects": [
+    {
+      "BaseEffect": "0AA797:Fallout4.esm",
+      "Data": {
+        "Magnitude": 1.25,
+        "Duration": 240
+      }
+    },
+    {
+      "BaseEffect": "102253:Fallout4.esm",
+      "Data": {
+        "Magnitude": 1.25,
+        "Duration": 240
+      }
+    },
+    {
+      "BaseEffect": "102254:Fallout4.esm",
+      "Data": {
+        "Magnitude": 2.0,
+        "Duration": 240
+      }
+    },
+    {
+      "BaseEffect": "03693D:Fallout4.esm",
+      "Data": {
+        "Magnitude": 2.0,
+        "Duration": 240
+      }
+    },
+    {
+      "BaseEffect": "1B5B29:Fallout4.esm",
+      "Data": {
+        "Magnitude": 2.0
+      }
+    },
+    {
+      "BaseEffect": "245EF2:Fallout4.esm",
+      "Data": {
+        "Magnitude": 35.0
+      }
+    }
+  ]
+}

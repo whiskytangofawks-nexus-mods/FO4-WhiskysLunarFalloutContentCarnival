@@ -1,0 +1,300 @@
+{
+  "FormKey": "000812:ccBGSFO4115-X02.esl",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 12460,
+  "EditorID": "ccBGSFO4115_Remnant",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "AutoCalcStats"
+  ],
+  "Level": {
+    "MutagenObjectType": "PcLevelMult",
+    "LevelMult": 1.0
+  },
+  "CalcMinLevel": 10,
+  "CalcMaxLevel": 50,
+  "DispositionBase": 35,
+  "UseTemplateActors": "2313",
+  "Unknown": 25973,
+  "Factions": [
+    {
+      "Faction": "0035DE:Fallout4.esm"
+    },
+    {
+      "Faction": "0342D0:Fallout4.esm"
+    },
+    {
+      "Faction": "035E9A:Fallout4.esm",
+      "Rank": -1
+    },
+    {
+      "Faction": "198846:Fallout4.esm"
+    }
+  ],
+  "Voice": "013AD2:Fallout4.esm",
+  "DefaultTemplate": "00002A:ccOTMFO4001-Remnants.esl",
+  "TemplateActors": {
+    "TraitTemplate": "000033:ccOTMFO4001-Remnants.esl",
+    "SpellListTemplate": "00002A:ccOTMFO4001-Remnants.esl",
+    "InventoryTemplate": "00002A:ccOTMFO4001-Remnants.esl",
+    "AttackDataTemplate": "00002A:ccOTMFO4001-Remnants.esl"
+  },
+  "Race": "013746:Fallout4.esm",
+  "AttackRace": "013746:Fallout4.esm",
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "05859B:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "0585A6:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "22D0F8:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "00000A:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "00003D:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    }
+  ],
+  "Aggression": "Aggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsFriendsAndAllies",
+  "AggroRadiusBehaviorEnabled": true,
+  "AggroRadiusAttack": 1024,
+  "Packages": [
+    "000ACF:ccBGSFO4115-X02.esl",
+    "03AC4A:Fallout4.esm"
+  ],
+  "Class": "20F487:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Enclave Remnant"
+  },
+  "CalculatedHealth": 85,
+  "GearedUpWeapons": 1,
+  "HeadParts": [
+    "01EEBB:Fallout4.esm",
+    "01F735:Fallout4.esm",
+    "02B891:Fallout4.esm",
+    "0423AF:Fallout4.esm",
+    "051631:Fallout4.esm",
+    "0844A7:Fallout4.esm",
+    "0E12A4:Fallout4.esm",
+    "11CCBD:Fallout4.esm",
+    "1436DB:Fallout4.esm",
+    "1436DC:Fallout4.esm"
+  ],
+  "HairColor": "0A0439:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "NAM7": 0.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.1,
+    "Muscular": 0.75,
+    "Fat": 0.15
+  },
+  "SoundLevel": "Normal",
+  "DefaultOutfit": "0000FA:ccOTMFO4001-Remnants.esl",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#F7EFEE",
+  "Morphs": [
+    {
+      "Key": 921646233,
+      "Value": 1.0
+    },
+    {
+      "Key": 921646303,
+      "Value": 1.0
+    },
+    {
+      "Key": 921646208,
+      "Value": 1.0
+    }
+  ],
+  "FaceMorphs": [
+    {
+      "Index": 0,
+      "Position": "0.029838111, 0.39167127, 0.17048958",
+      "Rotation": "0.2638719, 0, 0"
+    },
+    {
+      "Index": 1,
+      "Position": "0.32195342, -0.15408492, -0.27348852"
+    },
+    {
+      "Index": 2,
+      "Position": "0.20417692, -0.12868892, -0.3434439"
+    },
+    {
+      "Index": 3,
+      "Position": "-0.07275592, 0.13776948, -0.06396318"
+    },
+    {
+      "Index": 4,
+      "Position": "0, 0, 0.01967764",
+      "Scale": 0.26896754
+    },
+    {
+      "Index": 5,
+      "Position": "0, 0.10881159, 0.26657277",
+      "Rotation": "0, -0.11696529, 0",
+      "Scale": -0.36627108
+    },
+    {
+      "Index": 6,
+      "Position": "0.26326242, 0.26889142, -0.09267156"
+    },
+    {
+      "Index": 7,
+      "Position": "-0.008832129, 0.11462533, 0.23384361"
+    },
+    {
+      "Index": 8,
+      "Position": "-0.3619985, -0.2743863, -0.31144378"
+    },
+    {
+      "Index": 9,
+      "Position": "0, 0.039891932, -0.04429682",
+      "Scale": 0.24124525
+    },
+    {
+      "Index": 10,
+      "Position": "-0.07391687, 0.37274402, -2.3513287E-05"
+    },
+    {
+      "Index": 25,
+      "Position": "0, 0.30213174, -0.061477706"
+    },
+    {
+      "Index": 26,
+      "Position": "0.019755429, 0.19365893, 0.32630974"
+    },
+    {
+      "Index": 27,
+      "Position": "-0.23066276, 0.38711235, 0.09682307"
+    },
+    {
+      "Index": 921646266,
+      "Position": "-0.18484405, -0.01786826, -0.09849996"
+    },
+    {
+      "Index": 921646267,
+      "Position": "0, -0.15282384, 0.1946814"
+    },
+    {
+      "Index": 921646268,
+      "Position": "0, -0.29896066, 0.39854807"
+    },
+    {
+      "Index": 921646269,
+      "Position": "0.3777588, -0.22713402, 0.1565304",
+      "Scale": 0.11174473
+    },
+    {
+      "Index": 921646270,
+      "Position": "0, 0, -0.19680318"
+    },
+    {
+      "Index": 921646271,
+      "Position": "0.070475645, -0.24247946, -0.3144237",
+      "Rotation": "0.088096395, 0, 0.018190399",
+      "Scale": -0.3058745
+    },
+    {
+      "Index": 921646272,
+      "Position": "0, 0.12035993, 0.033188134"
+    },
+    {
+      "Index": 921646273,
+      "Position": "-0.23337027, -0.38686895, 0.2349788",
+      "Scale": 0.06792175
+    },
+    {
+      "Index": 921646274,
+      "Position": "0, 0.3083789, -0.26570347"
+    },
+    {
+      "Index": 921646275,
+      "Position": "0.19275236, -0.11831006, -0.123350486",
+      "Scale": -0.33347988
+    },
+    {
+      "Index": 921646276,
+      "Position": "-0.22533263, 0.112830736, 0.18379138"
+    },
+    {
+      "Index": 921646277,
+      "Position": "-0.06832867, 0.20265296, -0.10370311",
+      "Rotation": "0, 0, 0.25807905"
+    },
+    {
+      "Index": 921646278,
+      "Position": "0, 0.12052874, 0.025087161",
+      "Scale": 0.13155067
+    },
+    {
+      "Index": 921646279,
+      "Position": "0, 0.3578396, -0.24356337",
+      "Scale": -0.08655707
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

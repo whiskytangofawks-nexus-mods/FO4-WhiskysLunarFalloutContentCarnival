@@ -1,0 +1,74 @@
+{
+  "FormKey": "000034:ccOTMFO4001-Remnants.esl",
+  "VersionControl": 12460,
+  "EditorID": "ccOTMFO4001_LCharEnclaveSoldier",
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "00001C:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 12,
+        "Reference": "00001D:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 22,
+        "Reference": "00001F:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 30,
+        "Reference": "000020:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 40,
+        "Reference": "000021:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 55,
+        "Reference": "000022:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 70,
+        "Reference": "000023:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 85,
+        "Reference": "00048E:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 100,
+        "Reference": "000026:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    }
+  ]
+}

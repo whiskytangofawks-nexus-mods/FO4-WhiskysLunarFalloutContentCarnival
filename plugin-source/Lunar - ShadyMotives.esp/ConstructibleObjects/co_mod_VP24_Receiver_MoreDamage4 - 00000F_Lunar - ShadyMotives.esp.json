@@ -1,0 +1,60 @@
+{
+  "FormKey": "00000F:Lunar - ShadyMotives.esp",
+  "EditorID": "co_mod_VP24_Receiver_MoreDamage4",
+  "Components": [
+    {
+      "Component": "01FA91:Fallout4.esm",
+      "Count": 12
+    },
+    {
+      "Component": "01FAA5:Fallout4.esm",
+      "Count": 7
+    },
+    {
+      "Component": "01FAB0:Fallout4.esm",
+      "Count": 9
+    },
+    {
+      "Component": "01FAB4:Fallout4.esm",
+      "Count": 7
+    },
+    {
+      "Component": "03D294:Fallout4.esm",
+      "Count": 7
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Unknown1": "0x000000",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "HasPerk",
+        "ParameterOneRecord": "3EC17E:LunarFalloutOverhaul.esp",
+        "ParameterOneNumber": 37667198
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Unknown1": "0x000000",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "HasPerk",
+        "ParameterOneRecord": "16578F:Fallout4.esm",
+        "ParameterOneNumber": 1464207
+      }
+    }
+  ],
+  "CreatedObject": "00000D:Lunar - ShadyMotives.esp",
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

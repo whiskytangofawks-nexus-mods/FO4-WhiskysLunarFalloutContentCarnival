@@ -1,0 +1,16 @@
+{
+  "FormKey": "000FA5:RM_Mannequin_Raiders.esp",
+  "VersionControl": 10364,
+  "EditorID": "RM_MR_MannequinMale_Static",
+  "ObjectBounds": {
+    "First": "-22, -19, 0",
+    "Second": "23, 18, 127"
+  },
+  "Model": {
+    "File": "SetDressing\\Mannequin\\MaleMannequin1.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

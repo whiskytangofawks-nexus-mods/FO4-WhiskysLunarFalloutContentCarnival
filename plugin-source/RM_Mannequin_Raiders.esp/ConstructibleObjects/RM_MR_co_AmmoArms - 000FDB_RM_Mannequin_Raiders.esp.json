@@ -1,0 +1,28 @@
+{
+  "FormKey": "000FDB:RM_Mannequin_Raiders.esp",
+  "VersionControl": 10365,
+  "EditorID": "RM_MR_co_AmmoArms",
+  "Components": [
+    {
+      "Component": "01FAB7:Fallout4.esm",
+      "Count": 10
+    },
+    {
+      "Component": "05A0C4:Fallout4.esm",
+      "Count": 5
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "000803:RM_Mannequin_Raiders.esp",
+  "Categories": [
+    "245F2D:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 5
+    }
+  ]
+}

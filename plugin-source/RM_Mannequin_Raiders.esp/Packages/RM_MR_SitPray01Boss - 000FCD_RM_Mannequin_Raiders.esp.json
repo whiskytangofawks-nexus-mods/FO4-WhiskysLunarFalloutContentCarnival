@@ -1,0 +1,117 @@
+{
+  "FormKey": "000FCD:RM_Mannequin_Raiders.esp",
+  "VersionControl": 10364,
+  "EditorID": "RM_MR_SitPray01Boss",
+  "Type": "Package",
+  "PreferredSpeed": "Run",
+  "InterruptFlags": [
+    "HellosToPlayer",
+    "RandomConversations",
+    "ObserveCombatBehavior",
+    "GreetCorpseBehavior",
+    "ReactionToPlayerActions",
+    "FriendlyFireComments",
+    "AggroRadiusBehavior",
+    "AllowIdleChatter",
+    "WorldInteractions",
+    "OffForImportantScene",
+    "0x800",
+    "0x1000",
+    "0x2000",
+    "0x4000",
+    "0x8000",
+    "0x10000",
+    "0x20000",
+    "0x40000",
+    "0x80000",
+    "0x100000",
+    "0x200000",
+    "0x400000",
+    "0x800000",
+    "0x1000000",
+    "0x2000000",
+    "0x4000000",
+    "0x8000000",
+    "0x10000000",
+    "0x20000000",
+    "0x40000000",
+    "0x80000000",
+    "0x0"
+  ],
+  "ScheduleDayOfWeek": "Any",
+  "ScheduleHour": -1,
+  "ScheduleMinute": -1,
+  "Unknown3": "0x000000",
+  "PackageTemplate": "003896:Fallout4.esm",
+  "DataInputVersion": 3,
+  "Data": [
+    {
+      "Key": 0,
+      "Value": {
+        "MutagenObjectType": "PackageDataTarget",
+        "Type": "SingleRef",
+        "Target": {
+          "MutagenObjectType": "PackageTargetSpecificReference",
+          "Reference": "000F6B:RM_Mannequin_Raiders.esp"
+        }
+      }
+    },
+    {
+      "Key": 1,
+      "Value": {
+        "MutagenObjectType": "PackageDataFloat"
+      }
+    },
+    {
+      "Key": 2,
+      "Value": {
+        "MutagenObjectType": "PackageDataBool"
+      }
+    },
+    {
+      "Key": 4,
+      "Value": {
+        "MutagenObjectType": "PackageDataBool"
+      }
+    },
+    {
+      "Key": 6,
+      "Value": {
+        "MutagenObjectType": "PackageDataTarget",
+        "Target": {
+          "MutagenObjectType": "PackageTargetObjectType",
+          "Type": "Food"
+        }
+      }
+    },
+    {
+      "Key": 8,
+      "Value": {
+        "MutagenObjectType": "PackageDataBool",
+        "Data": true
+      }
+    }
+  ],
+  "XnamMarker": "0x09",
+  "OnBegin": {
+    "Topics": [
+      {
+        "MutagenObjectType": "TopicReference"
+      }
+    ]
+  },
+  "OnEnd": {
+    "Topics": [
+      {
+        "MutagenObjectType": "TopicReference"
+      }
+    ]
+  },
+  "OnChange": {
+    "Topics": [
+      {
+        "MutagenObjectType": "TopicReference"
+      }
+    ]
+  }
+}

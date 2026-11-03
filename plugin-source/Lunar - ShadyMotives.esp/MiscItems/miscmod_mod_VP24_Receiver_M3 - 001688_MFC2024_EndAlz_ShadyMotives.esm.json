@@ -1,0 +1,22 @@
+{
+  "FormKey": "001688:MFC2024_EndAlz_ShadyMotives.esm",
+  "EditorID": "miscmod_mod_VP24_Receiver_M3",
+  "ObjectBounds": {
+    "First": "-8, -6, 0",
+    "Second": "8, 7, 7"
+  },
+  "PreviewTransform": "2488F9:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Heavy Plasma Advanced Receiver"
+  },
+  "Model": {
+    "File": "Props\\ModsPartbox\\ModBox.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "135C17:Fallout4.esm"
+  ],
+  "Value": 60,
+  "Weight": 0.5
+}

@@ -1,0 +1,15 @@
+{
+  "ModKey": "RM_Mannequin_Raiders.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Stats": {
+      "Version": 0.95,
+      "NextFormID": 4073
+    },
+    "Author": "DEFAULT",
+    "INTV": "0x01000000"
+  }
+}

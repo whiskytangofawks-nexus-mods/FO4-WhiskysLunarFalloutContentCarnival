@@ -1,0 +1,70 @@
+{
+  "MutagenObjectType": "WeaponModification",
+  "FormKey": "002182:AshlandStationSettlement.esp",
+  "MajorRecordFlagsRaw": 16,
+  "EditorID": "mod_Legendary_Weapon_AtomsFury",
+  "Fallout4MajorRecordFlags": [
+    "0x10"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Atom's Fury"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Lasers explode with radioactivity on impact doing 25 radiation damage in a small area."
+  },
+  "AttachPoint": "1E32C8:Fallout4.esm",
+  "Priority": 100,
+  "MajorFlags": [
+    "0x10"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Weapon+Property>",
+      "Property": "Value",
+      "Value": 4.0,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Weapon+Property>",
+      "Property": "Keywords",
+      "Record": "1B3FAC:Fallout4.esm",
+      "Value": 510,
+      "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Weapon+Property>",
+      "Property": "Keywords",
+      "Record": "1CC46A:Fallout4.esm",
+      "Value": 510,
+      "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Weapon+Property>",
+      "Property": "Keywords",
+      "Record": "03D4EA:AshlandStationSettlement.esp",
+      "Value": 510,
+      "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Weapon+Property>",
+      "Property": "ImpactDataSet",
+      "Record": "0021AA:AshlandStationSettlement.esp",
+      "Value": 510
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Weapon+Property>",
+      "Property": "CritEffect",
+      "Record": "0021AD:AshlandStationSettlement.esp",
+      "Value": 510
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Weapon+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "00217D:AshlandStationSettlement.esp",
+      "Value": 510,
+      "FunctionType": "Add"
+    }
+  ]
+}

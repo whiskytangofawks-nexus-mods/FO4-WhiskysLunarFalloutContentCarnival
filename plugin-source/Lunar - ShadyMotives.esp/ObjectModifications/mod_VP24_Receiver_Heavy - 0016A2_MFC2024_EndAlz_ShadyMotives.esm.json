@@ -1,0 +1,79 @@
+{
+  "MutagenObjectType": "WeaponModification",
+  "FormKey": "0016A2:MFC2024_EndAlz_ShadyMotives.esm",
+  "EditorID": "mod_VP24_Receiver_Heavy",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Heavy Frame Capacitor"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Heavier weight. Slower aim. Improved damage."
+  },
+  "Model": {
+    "File": "VP24\\HeavyWeapon\\VP24_WeaponMain.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "AttachPoint": "024004:Fallout4.esm",
+  "AttachParentSlots": [
+    "02249D:Fallout4.esm",
+    "04B6E1:Fallout4.esm",
+    "149CA8:Fallout4.esm",
+    "05D4D7:Fallout4.esm"
+  ],
+  "TargetOmodKeywords": [
+    "0016A8:MFC2024_EndAlz_ShadyMotives.esm"
+  ],
+  "LooseMod": "00168A:MFC2024_EndAlz_ShadyMotives.esm",
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Weapon+Property>",
+      "Property": "AttackActionPointCost",
+      "Value": 0.25,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Weapon+Property>",
+      "Property": "MaxRange",
+      "Value": 9.0,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Weapon+Property>",
+      "Property": "MinRange",
+      "Value": 5.0,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Weapon+Property>",
+      "Property": "SightedTransitionSeconds",
+      "Value": 0.05,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Weapon+Property>",
+      "Property": "Weight",
+      "Value": 0.4,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Weapon+Property>",
+      "Property": "AttackDamage",
+      "Value": 0.1,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Weapon+Property>",
+      "Property": "Value",
+      "Value": 0.15,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Weapon+Property>",
+      "Property": "Keywords",
+      "Record": "16303A:Fallout4.esm",
+      "Value": 342,
+      "FunctionType": "Add"
+    }
+  ]
+}

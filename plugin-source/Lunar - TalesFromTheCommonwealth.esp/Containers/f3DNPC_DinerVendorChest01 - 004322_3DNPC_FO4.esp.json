@@ -1,0 +1,41 @@
+{
+  "FormKey": "004322:3DNPC_FO4.esp",
+  "EditorID": "f3DNPC_DinerVendorChest01",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Locker"
+  },
+  "Model": {
+    "File": "Markers\\EditorMarkers\\ContainerMarker.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Items": [
+    {
+      "Item": {
+        "Item": "09C2AF:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "09C2B7:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "1338E8:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "000006:3DNPC-eXoPatch.esp",
+        "Count": 1
+      }
+    }
+  ],
+  "Flags": [
+    "Respawns"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "MutagenObjectType": "WeaponModification",
+  "FormKey": "0016A9:MFC2024_EndAlz_ShadyMotives.esm",
+  "EditorID": "mod_VP24_Receiver_Standard",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Standard Capacitor"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Standard."
+  },
+  "Model": {
+    "File": "VP24\\HeavyWeapon\\VP24_WeaponMain.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "AttachPoint": "024004:Fallout4.esm",
+  "AttachParentSlots": [
+    "02249D:Fallout4.esm",
+    "04B6E1:Fallout4.esm",
+    "149CA8:Fallout4.esm",
+    "05D4D7:Fallout4.esm"
+  ],
+  "TargetOmodKeywords": [
+    "0016A8:MFC2024_EndAlz_ShadyMotives.esm"
+  ],
+  "LooseMod": "001687:MFC2024_EndAlz_ShadyMotives.esm",
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Weapon+Property>",
+      "Property": "MaxRange",
+      "Value": 9.0,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Weapon+Property>",
+      "Property": "MinRange",
+      "Value": 5.0,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Weapon+Property>",
+      "Property": "Keywords",
+      "Record": "163038:Fallout4.esm",
+      "Value": 342,
+      "FunctionType": "Add"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "FormKey": "000804:RM_Mannequin_Raiders.esp",
+  "VersionControl": 10365,
+  "EditorID": "RM_MR_HandCannon_Projectile",
+  "ObjectBounds": {
+    "First": "-6, -46, -5",
+    "Second": "6, -22, 6"
+  },
+  "Model": {
+    "File": "RedMar_Mannequin_Raiders\\RM_MR_Handcannon_part.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Unused": "[]",
+  "Flags": [
+    "Explosion",
+    "AltTrigger",
+    "CanBePickedUp",
+    "PinsLimbs",
+    "PassThroughSmallTransparent"
+  ],
+  "Type": "Missile",
+  "Gravity": 0.4,
+  "Speed": 2500.0,
+  "Range": 22000.0,
+  "ExplosionAltTriggerProximity": 1.0,
+  "Explosion": "02FC47:Fallout4.esm",
+  "Sound": "054A65:Fallout4.esm",
+  "MuzzleFlashDuration": 0.05,
+  "FadeDuration": 0.5,
+  "ImpactForce": 50.0,
+  "CollisionRadius": 6.0,
+  "Lifetime": 0.5,
+  "RelaunchInterval": 0.25,
+  "VATSProjectile": "000804:RM_Mannequin_Raiders.esp",
+  "MuzzleFlashModel": "",
+  "SoundLevel": 4
+}

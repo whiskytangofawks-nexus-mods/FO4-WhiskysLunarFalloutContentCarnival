@@ -1,0 +1,34 @@
+{
+  "FormKey": "000803:RM_Mannequin_Raiders.esp",
+  "VersionControl": 10365,
+  "EditorID": "Ammo_RM_MR_HandCannon",
+  "ObjectBounds": {
+    "First": "-6, -22, -6",
+    "Second": "6, 1, 6"
+  },
+  "PreviewTransform": "23CA37:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Mannequin Arm"
+  },
+  "Model": {
+    "File": "Ammo\\FatMan\\AmmoFatMan.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "PickUpSound": "0347DF:Fallout4.esm",
+  "PutDownSound": "0347E0:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Keywords": [
+    "0F4AE8:Fallout4.esm"
+  ],
+  "Value": 5,
+  "Weight": 12.0,
+  "Projectile": "000804:RM_Mannequin_Raiders.esp",
+  "ShortName": {
+    "TargetLanguage": "English",
+    "Value": "Arm"
+  }
+}

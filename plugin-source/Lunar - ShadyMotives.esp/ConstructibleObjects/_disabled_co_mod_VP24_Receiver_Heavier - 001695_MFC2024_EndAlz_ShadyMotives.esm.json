@@ -1,0 +1,35 @@
+{
+  "FormKey": "001695:MFC2024_EndAlz_ShadyMotives.esm",
+  "EditorID": "_disabled_co_mod_VP24_Receiver_Heavier",
+  "Components": [
+    {
+      "Component": "01FAA5:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FAB0:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FAB4:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 15
+    },
+    {
+      "Component": "03D294:Fallout4.esm",
+      "Count": 6
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

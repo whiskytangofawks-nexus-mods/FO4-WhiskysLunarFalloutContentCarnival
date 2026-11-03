@@ -1,0 +1,22 @@
+{
+  "FormKey": "001689:MFC2024_EndAlz_ShadyMotives.esm",
+  "EditorID": "miscmod_mod_VP24_Receiver_M2BC",
+  "ObjectBounds": {
+    "First": "-8, -6, 0",
+    "Second": "8, 7, 7"
+  },
+  "PreviewTransform": "2488F9:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Heavy Plasma Tuned Perfected Receiver"
+  },
+  "Model": {
+    "File": "Props\\ModsPartbox\\ModBox.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "135C17:Fallout4.esm"
+  ],
+  "Value": 40,
+  "Weight": 0.5
+}

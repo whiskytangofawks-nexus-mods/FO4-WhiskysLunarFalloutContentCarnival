@@ -1,0 +1,358 @@
+{
+  "FormKey": "000FD1:RM_Mannequin_Raiders.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 10364,
+  "EditorID": "RM_Enc_Face01",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "ObjectBounds": {
+    "First": "-22, -14, 0",
+    "Second": "22, 14, 128"
+  },
+  "Flags": [
+    "Respawn"
+  ],
+  "XpValueOffset": 7,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 10
+  },
+  "CalcMinLevel": 1,
+  "CalcMaxLevel": 25,
+  "DispositionBase": 35,
+  "Unknown": 24909,
+  "Factions": [
+    {
+      "Faction": "02FB84:Fallout4.esm"
+    }
+  ],
+  "Voice": "02FB80:Fallout4.esm",
+  "Race": "013746:Fallout4.esm",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002CD:Fallout4.esm",
+      "Value": 30.0
+    },
+    {
+      "ActorValue": "0002CC:Fallout4.esm",
+      "Value": 15.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 240.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm",
+      "Value": 5.0
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm",
+      "Value": 5.0
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 5.0
+    },
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "0585A4:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "0585A6:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "188A73:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "1BBCBD:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Assistance": "HelpsAllies",
+  "AggroRadiusBehaviorEnabled": true,
+  "AggroRadiusWarn": 1024,
+  "AggroRadiusWarnOrAttack": 512,
+  "AggroRadiusAttack": 128,
+  "Class": "1CD0A9:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Child of Atom"
+  },
+  "CalculatedHealth": 140,
+  "CalculatedActionPoints": 50,
+  "GearedUpWeapons": 1,
+  "HeadParts": [
+    "01EEBB:Fallout4.esm",
+    "01F735:Fallout4.esm",
+    "02B891:Fallout4.esm",
+    "0423AF:Fallout4.esm",
+    "051631:Fallout4.esm",
+    "0844A7:Fallout4.esm",
+    "11CCBD:Fallout4.esm",
+    "1D2A60:Fallout4.esm",
+    "1D2A61:Fallout4.esm",
+    "1D7F9E:Fallout4.esm"
+  ],
+  "HairColor": "19EE64:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "NAM7": 0.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.6355,
+    "Muscular": 0.289,
+    "Fat": 0.0755
+  },
+  "SoundLevel": "Normal",
+  "DefaultOutfit": "0E7474:Fallout4.esm",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "HeadTexture": "16F83D:Fallout4.esm",
+  "TextureLighting": "#F7EFEE",
+  "Morphs": [
+    {
+      "Key": 921646612,
+      "Value": 0.91
+    },
+    {
+      "Key": 921646312,
+      "Value": 0.72
+    },
+    {
+      "Key": 921646550,
+      "Value": 0.07
+    },
+    {
+      "Key": 921646200,
+      "Value": 0.0401737
+    },
+    {
+      "Key": 921646547,
+      "Value": 0.83763754
+    },
+    {
+      "Key": 921646233,
+      "Value": 0.59
+    },
+    {
+      "Key": 921646603,
+      "Value": 0.06
+    },
+    {
+      "Key": 921646549,
+      "Value": -0.97
+    },
+    {
+      "Key": 921646274,
+      "Value": 0.92
+    },
+    {
+      "Key": 921646503,
+      "Value": 0.55
+    },
+    {
+      "Key": 921646548,
+      "Value": -0.48
+    }
+  ],
+  "BodyMorphRegionValues": {
+    "Head": -0.51,
+    "UpperTorso": -0.34,
+    "Arms": -0.08,
+    "LowerTorso": -0.3,
+    "Legs": -0.23
+  },
+  "FaceMorphs": [
+    {
+      "Index": 0,
+      "Position": "-0.25069973, 0.08718484, 0.02488423",
+      "Rotation": "0.2918346, 0, 0"
+    },
+    {
+      "Index": 1,
+      "Position": "0.25604823, -0.31003863, -0.03707757"
+    },
+    {
+      "Index": 2,
+      "Position": "-0.06, -0.14, 0.24"
+    },
+    {
+      "Index": 3,
+      "Position": "0.11247233, 0.27549073, 0.33093452",
+      "Scale": -0.23531729
+    },
+    {
+      "Index": 4,
+      "Position": "0, 0, -0.01",
+      "Scale": 0.14
+    },
+    {
+      "Index": 5,
+      "Position": "0.2906553, -0.072886884, 0.25230974",
+      "Rotation": "0, 0.08621627, 0",
+      "Scale": -0.1
+    },
+    {
+      "Index": 6,
+      "Position": "-0.33330226, -0.23707357, 0.022800393"
+    },
+    {
+      "Index": 7,
+      "Position": "-0.14084998, -0.18361588, 0.044535354"
+    },
+    {
+      "Index": 8,
+      "Position": "-0.0016191931, 0.27, 0.20285627",
+      "Scale": 0.19784103
+    },
+    {
+      "Index": 9,
+      "Position": "0.00975483, -0.18752313, 0.30126122",
+      "Scale": -0.04579992
+    },
+    {
+      "Index": 10,
+      "Position": "-0.048977487, -0.027566869, -0.319203",
+      "Scale": -0.14975438
+    },
+    {
+      "Index": 25,
+      "Position": "0, -0.19272266, -0.33226377",
+      "Scale": 0.17803264
+    },
+    {
+      "Index": 26,
+      "Position": "-0.4, 0.8, -0.36"
+    },
+    {
+      "Index": 27,
+      "Position": "-0.1478032, -0.19806631, -0.11971248"
+    },
+    {
+      "Index": 62,
+      "Position": "-0.16959585, 0.23, -0.06"
+    },
+    {
+      "Index": 63,
+      "Position": "0, 0.041080672, -0.19910142"
+    },
+    {
+      "Index": 921646266,
+      "Position": "0.1343568, 0.0875983, -0.058516312",
+      "Scale": 0.21812692
+    },
+    {
+      "Index": 921646267,
+      "Position": "-0.09464858, -0.04, 0.20090218"
+    },
+    {
+      "Index": 921646268,
+      "Position": "0, 0.07779113, 0.1738"
+    },
+    {
+      "Index": 921646269,
+      "Position": "-0.12205617, 0, -0.14",
+      "Rotation": "-0.20502885, 0, 0",
+      "Scale": -0.3024942
+    },
+    {
+      "Index": 921646270,
+      "Position": "0, 0, 0.2264313"
+    },
+    {
+      "Index": 921646271,
+      "Position": "0.068926275, -0.12, 0.09951424",
+      "Rotation": "0.58, 0, 0.12",
+      "Scale": 0.13
+    },
+    {
+      "Index": 921646272,
+      "Position": "0, 0.28885692, -0.34568983"
+    },
+    {
+      "Index": 921646273,
+      "Position": "-0.08392049, -0.02, -0.3",
+      "Rotation": "-0.43, 0, 0",
+      "Scale": -0.21965463
+    },
+    {
+      "Index": 921646274,
+      "Position": "0, 0.21914598, -0.3",
+      "Scale": -0.17788722
+    },
+    {
+      "Index": 921646275,
+      "Position": "0.15188144, 0.36, -0.38",
+      "Rotation": "0.14627081, 0, 0",
+      "Scale": 0.16
+    },
+    {
+      "Index": 921646276,
+      "Position": "0.08914782, -0.2, 0.2800969",
+      "Scale": -0.024685306
+    },
+    {
+      "Index": 921646277,
+      "Position": "-0.07, 0.11, -0.30220273",
+      "Rotation": "0, 0, 0.13"
+    },
+    {
+      "Index": 921646278,
+      "Position": "0, -0.22433008, 0.25704932",
+      "Scale": 0.15058918
+    },
+    {
+      "Index": 921646279,
+      "Position": "0, -0.46, -0.3351979",
+      "Scale": -0.21722575
+    }
+  ],
+  "FacialMorphIntensity": 2.0,
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

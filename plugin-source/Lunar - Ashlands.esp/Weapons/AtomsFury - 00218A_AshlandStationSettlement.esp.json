@@ -1,0 +1,123 @@
+{
+  "FormKey": "00218A:AshlandStationSettlement.esp",
+  "EditorID": "AtomsFury",
+  "PreviewTransform": "248AB1:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Atom's Fury"
+  },
+  "Model": {
+    "File": "Weapons\\HandMade\\Recievers\\DummyReciever.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "EquipmentType": "013F45:Fallout4.esm",
+  "BlockBashImpactDataSet": "123EE1:Fallout4.esm",
+  "PickUpSound": "034923:Fallout4.esm",
+  "PutDownSound": "01F5C3:Fallout4.esm",
+  "Keywords": [
+    "03E208:Fallout4.esm",
+    "04742D:Fallout4.esm",
+    "04A0A3:Fallout4.esm",
+    "07820B:Fallout4.esm",
+    "0E27BD:Fallout4.esm",
+    "0EA8FB:Fallout4.esm",
+    "0F4AEA:Fallout4.esm",
+    "0FE26E:Fallout4.esm",
+    "10C485:Fallout4.esm",
+    "1466F0:Fallout4.esm",
+    "1C9E78:Fallout4.esm",
+    "22575E:Fallout4.esm",
+    "24A0D7:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InstanceNaming": "2377CF:Fallout4.esm",
+  "AttachParentSlots": [
+    "024004:Fallout4.esm",
+    "1E32C8:Fallout4.esm",
+    "24A0D8:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "136453:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "136452:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1889E1:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "002182:AshlandStationSettlement.esp",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "04F21D:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "Ammo": "075FE4:Fallout4.esm",
+  "Speed": 3.0,
+  "ReloadSpeed": 1.0,
+  "Reach": 1.0,
+  "MinRange": 256.0,
+  "MaxRange": 256.0,
+  "AttackDelay": 0.15,
+  "DamageOutOfRangeMult": 0.5,
+  "Flags": [
+    "CritEffectOnDeath",
+    "ChargingAttack",
+    "Automatic"
+  ],
+  "Capacity": 1100,
+  "AnimationType": "Gun",
+  "SecondaryDamage": 6.0,
+  "Weight": 18.0,
+  "Value": 750,
+  "SoundLevel": "VeryLoud",
+  "AttackFailSound": "01DACD:Fallout4.esm",
+  "EquipSound": "042B3B:Fallout4.esm",
+  "UnequipSound": "1526AC:Fallout4.esm",
+  "AnimationAttackSeconds": 2.2,
+  "ActionPointCost": 30.0,
+  "Stagger": "Small",
+  "Unknown3": 2139095039,
+  "ExtraData": {
+    "AnimationFireSeconds": 1.0,
+    "RumbleLeftMotorStrength": 0.7,
+    "RumbleRightMotorStrength": 0.7,
+    "RumbleDuration": 0.15,
+    "AnimationReloadSeconds": 4.866677,
+    "SightedTransitionSeconds": 0.3,
+    "NumProjectiles": 1,
+    "Pattern": "Triangle"
+  },
+  "CritDamageMult": 2.0,
+  "CritChargeBonus": 1.0,
+  "CritEffect": "0731B2:Fallout4.esm",
+  "ImpactDataSet": "09C661:Fallout4.esm",
+  "NpcAddAmmoList": "1B2B2C:Fallout4.esm",
+  "AimModel": "19E155:Fallout4.esm",
+  "Zoom": "04B246:Fallout4.esm",
+  "DamageTypes": [
+    {
+      "DamageType": "060A81:Fallout4.esm",
+      "Value": 15
+    },
+    {
+      "DamageType": "060A85:Fallout4.esm",
+      "Value": 15
+    }
+  ]
+}

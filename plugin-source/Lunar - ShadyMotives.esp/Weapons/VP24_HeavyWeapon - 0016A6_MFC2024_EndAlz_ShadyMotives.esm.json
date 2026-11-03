@@ -1,0 +1,111 @@
+{
+  "FormKey": "0016A6:MFC2024_EndAlz_ShadyMotives.esm",
+  "EditorID": "VP24_HeavyWeapon",
+  "ObjectBounds": {
+    "First": "-14, -25, -15",
+    "Second": "17, 51, 21"
+  },
+  "PreviewTransform": "0016AB:MFC2024_EndAlz_ShadyMotives.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Tetryon Accelerator"
+  },
+  "Model": {
+    "File": "Weapons\\HandMade\\Recievers\\DummyReciever.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "EquipmentType": "013F45:Fallout4.esm",
+  "BlockBashImpactDataSet": "123EE1:Fallout4.esm",
+  "PickUpSound": "034923:Fallout4.esm",
+  "PutDownSound": "01F5C3:Fallout4.esm",
+  "Keywords": [
+    "092A85:Fallout4.esm",
+    "0016A8:MFC2024_EndAlz_ShadyMotives.esm",
+    "1C9E78:Fallout4.esm",
+    "04742D:Fallout4.esm",
+    "22575E:Fallout4.esm",
+    "04A0A3:Fallout4.esm",
+    "0F4AEA:Fallout4.esm",
+    "10C485:Fallout4.esm",
+    "0016A7:MFC2024_EndAlz_ShadyMotives.esm",
+    "07820B:Fallout4.esm",
+    "206470:Fallout4.esm",
+    "001681:MFC2024_EndAlz_ShadyMotives.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InstanceNaming": "2377CF:Fallout4.esm",
+  "AttachParentSlots": [
+    "1E32C8:Fallout4.esm",
+    "24A0D8:Fallout4.esm",
+    "024004:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Default"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "0016A9:MFC2024_EndAlz_ShadyMotives.esm",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "FirstPersonModel": {
+    "File": "Weapons\\HandMade\\Recievers\\DummyReciever.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Ammo": "075FE4:Fallout4.esm",
+  "Speed": 1.0,
+  "ReloadSpeed": 1.0,
+  "Reach": 1.0,
+  "MinRange": 256.0,
+  "MaxRange": 256.0,
+  "AttackDelay": 0.4,
+  "DamageOutOfRangeMult": 0.5,
+  "OnHit": "DismemberOnly",
+  "Flags": [
+    "CritEffectOnDeath",
+    "Automatic"
+  ],
+  "Capacity": 250,
+  "AnimationType": "Gun",
+  "SecondaryDamage": 6.0,
+  "Weight": 17.0,
+  "Value": 500,
+  "BaseDamage": 22,
+  "SoundLevel": "VeryLoud",
+  "AttackFailSound": "01DACD:Fallout4.esm",
+  "EquipSound": "042B3B:Fallout4.esm",
+  "UnequipSound": "042B3C:Fallout4.esm",
+  "AccuracyBonus": 100,
+  "AnimationAttackSeconds": 2.2,
+  "ActionPointCost": 30.0,
+  "Stagger": "Large",
+  "Unknown3": 2139095039,
+  "ExtraData": {
+    "AnimationFireSeconds": 0.033343334,
+    "RumbleLeftMotorStrength": 1.0,
+    "RumbleRightMotorStrength": 1.0,
+    "RumbleDuration": 0.15,
+    "AnimationReloadSeconds": 8.6,
+    "BoltAnimSeconds": 1.0666667,
+    "SightedTransitionSeconds": 0.3,
+    "NumProjectiles": 8,
+    "ProjectileOverride": "125C9B:Fallout4.esm"
+  },
+  "CritDamageMult": 2.0,
+  "CritChargeBonus": 1.0,
+  "CritEffect": "139F8C:Fallout4.esm",
+  "ImpactDataSet": "15BDAC:Fallout4.esm",
+  "NpcAddAmmoList": "1B2B2C:Fallout4.esm",
+  "AimModel": "03A75D:Fallout4.esm",
+  "Zoom": "04B246:Fallout4.esm"
+}

@@ -1,0 +1,49 @@
+{
+  "FormKey": "0016AA:MFC2024_EndAlz_ShadyMotives.esm",
+  "EditorID": "co_mod_VP24_Receiver_Standard",
+  "Components": [
+    {
+      "Component": "03D294:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FAB4:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FAB0:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FAA5:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 5
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Unknown1": "0x000000",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "HasPerk",
+        "ParameterOneRecord": "04A0DA:Fallout4.esm",
+        "ParameterOneNumber": 303322
+      }
+    }
+  ],
+  "CreatedObject": "0016A9:MFC2024_EndAlz_ShadyMotives.esm",
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

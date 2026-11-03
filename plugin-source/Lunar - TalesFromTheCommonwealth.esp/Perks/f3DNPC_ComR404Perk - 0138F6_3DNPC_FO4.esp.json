@@ -1,0 +1,39 @@
+{
+  "FormKey": "0138F6:3DNPC_FO4.esp",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "f3DNPC_ComR404Perk",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Perfect Weapon"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Thanks to your relationship with R4-04, your AP and critical hit damage has increased by 5%."
+  },
+  "NumRanks": 1,
+  "Swf": "Components\\VaultBoys\\Perks\\Gift of Gab.swf",
+  "Effects": [
+    {
+      "MutagenObjectType": "PerkEntryPointModifyValue",
+      "PerkEntryID": 0,
+      "EntryPoint": "ModMyCriticalHitDamageMult",
+      "PerkConditionTabCount": 3,
+      "Modification": "Multiply",
+      "Value": 1.05
+    },
+    {
+      "MutagenObjectType": "PerkEntryPointModifyValue",
+      "PerkEntryID": 2,
+      "EntryPoint": "ModVATSAttackActionPoints",
+      "PerkConditionTabCount": 3,
+      "Modification": "Multiply",
+      "Value": 1.05
+    }
+  ],
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

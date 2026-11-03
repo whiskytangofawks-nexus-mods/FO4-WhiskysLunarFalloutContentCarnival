@@ -1,0 +1,24 @@
+{
+  "FormKey": "03BE1B:AshlandStationSettlement.esp",
+  "EditorID": "co_Armor_Power_Raider_Helm_RadiantBss",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 5
+    },
+    {
+      "Component": "000801:Lunar - PowerArmorRepairReqs.esp",
+      "Count": 2
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "002186:AshlandStationSettlement.esp",
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "FormKey": "00003A:ccOTMFO4001-Remnants.esl",
+  "VersionControl": 12460,
+  "EditorID": "ccOTMFO4001_LLI_EnclaveTrooper_Flamer",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "188A72:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "188A77:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 10,
+        "Reference": "188A72:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 50,
+        "Reference": "1B637A:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 50,
+        "Reference": "24A3ED:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

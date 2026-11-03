@@ -1,0 +1,47 @@
+{
+  "MutagenObjectType": "ArmorModification",
+  "FormKey": "0004C2:ccOTMFO4001-Remnants.esl",
+  "VersionControl": 12460,
+  "EditorID": "ccOTMFO4001_OMOD_ColonelUniform_Lining_Torso_ResistanceRadiation",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Lead Lined"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Reduces radiation damage."
+  },
+  "AttachPoint": "022821:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0004B2:ccOTMFO4001-Remnants.esl"
+  ],
+  "LooseMod": "0004CC:ccOTMFO4001-Remnants.esl",
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Armor+Property>",
+      "Property": "Weight",
+      "Value": 0.5,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Armor+Property>",
+      "Property": "Value",
+      "Value": 0.4,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
+      "Property": "Keywords",
+      "Record": "1FE356:Fallout4.esm",
+      "Value": 524,
+      "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkFloatProperty<Armor+Property>",
+      "Property": "DamageTypeValue",
+      "Record": "060A85:Fallout4.esm",
+      "Value": 40.0,
+      "FunctionType": "Add"
+    }
+  ]
+}

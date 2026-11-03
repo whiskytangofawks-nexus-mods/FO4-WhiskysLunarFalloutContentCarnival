@@ -1,0 +1,95 @@
+{
+  "FormKey": "006FE7:AshlandStationSettlement.esp",
+  "EditorID": "WorkshopVendorChestWeapon04BSS",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Locker"
+  },
+  "Model": {
+    "File": "Markers\\EditorMarkers\\ContainerMarker.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Items": [
+    {
+      "Item": {
+        "Item": "06738B:Fallout4.esm",
+        "Count": 12
+      }
+    },
+    {
+      "Item": {
+        "Item": "07C70D:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "085318:Fallout4.esm",
+        "Count": 6
+      }
+    },
+    {
+      "Item": {
+        "Item": "08531F:Fallout4.esm",
+        "Count": 3
+      }
+    },
+    {
+      "Item": {
+        "Item": "085320:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "085321:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "0E5750:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "10A340:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "11002A:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "153515:Fallout4.esm",
+        "Count": 3
+      }
+    },
+    {
+      "Item": {
+        "Item": "188A73:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "23CD73:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "249959:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Flags": [
+    "Respawns"
+  ]
+}

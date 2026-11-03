@@ -1,0 +1,83 @@
+{
+  "FormKey": "000FE8:RM_Mannequin_Raiders.esp",
+  "VersionControl": 10365,
+  "EditorID": "RM_MR_ClothesCopy",
+  "PreviewTransform": "186DD7:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "  Long Rags"
+  },
+  "ObjectEffect": "2483D1:Fallout4.esm",
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "Clothes\\ChildrenOfAtom\\OutfitGO.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body",
+      "TorsoArmor",
+      "LeftArmArmor",
+      "RightArmArmor",
+      "LeftLegArmor",
+      "RightLegArmor"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Keywords": [
+    "04F42C:Fallout4.esm",
+    "07820B:Fallout4.esm",
+    "20DE40:Fallout4.esm",
+    "23D317:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InstanceNaming": "20DE44:Fallout4.esm",
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0E6F17:Fallout4.esm"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "21DBAA:Fallout4.esm"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "21DBA9:Fallout4.esm"
+    }
+  ],
+  "Value": 10,
+  "Weight": 2.0,
+  "Unused": "0x000000",
+  "Resistances": [
+    {
+      "DamageType": "060A85:Fallout4.esm",
+      "Value": 25
+    }
+  ],
+  "AttachParentSlots": [
+    "20DE3E:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "Default": true
+    },
+    {
+      "Keywords": [
+        "20DE43:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "20DE3F:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ]
+}

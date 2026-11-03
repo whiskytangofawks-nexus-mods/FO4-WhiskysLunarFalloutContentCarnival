@@ -1,0 +1,578 @@
+{
+  "FormKey": "00EAF0:3DNPC_FO4.esp",
+  "MajorRecordFlagsRaw": 1073741824,
+  "EditorID": "CompBirdiePipeBoltAction",
+  "Fallout4MajorRecordFlags": [
+    "0x40000000"
+  ],
+  "PreviewTransform": "248AB3:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Pipe Bolt-Action"
+  },
+  "Model": {
+    "File": "Weapons\\HandMade\\Recievers\\DummyReciever.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "EquipmentType": "013F45:Fallout4.esm",
+  "BlockBashImpactDataSet": "0183FF:Fallout4.esm",
+  "Keywords": [
+    "0F4AEA:Fallout4.esm",
+    "03ADB3:Fallout4.esm",
+    "092A86:Fallout4.esm",
+    "0CF786:Fallout4.esm",
+    "0D192E:Fallout4.esm",
+    "14DBB3:Fallout4.esm",
+    "0464F0:Fallout4.esm",
+    "01DC63:Fallout4.esm",
+    "02501A:Fallout4.esm",
+    "193506:Fallout4.esm",
+    "03D40A:Fallout4.esm",
+    "1C9E78:Fallout4.esm",
+    "1E325D:Fallout4.esm",
+    "24A0D7:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InstanceNaming": "2377CF:Fallout4.esm",
+  "AttachParentSlots": [
+    "024004:Fallout4.esm",
+    "0498A0:Fallout4.esm",
+    "1E32C8:Fallout4.esm",
+    "24A0D8:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Default"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "0498A2:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "148357:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1483B7:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "14839F:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "148410:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "04F21D:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Simple Pistol"
+      },
+      "Keywords": [
+        "160404:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "0498A2:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "148357:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1483B7:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "14839F:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "148410:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "04F21D:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Simple Rifle"
+      },
+      "Keywords": [
+        "1642A7:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "0498A2:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "148357:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1483B6:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1483A0:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "148410:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "04F21D:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Pistol"
+      },
+      "Keywords": [
+        "0CF78F:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "0498A2:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "148357:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1483B7:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "14839F:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "148410:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "04F21D:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Rifle"
+      },
+      "Keywords": [
+        "0CF793:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "0498A2:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "148357:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1483B6:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1483A0:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "148410:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "04F21D:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Sniper Rifle"
+      },
+      "Keywords": [
+        "0CF797:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "0498A2:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "148357:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1483B6:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "14839D:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "14840D:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "04F21D:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Random"
+      },
+      "Keywords": [
+        "1642A6:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "0498A2:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A86:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A85:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A80:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A7D:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A87:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Random Pistol"
+      },
+      "Keywords": [
+        "18E41D:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "0498A2:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A86:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A84:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A80:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A7D:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A87:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Random Rifle"
+      },
+      "Keywords": [
+        "18E41E:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "0498A2:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A86:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A83:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A80:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A7D:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A87:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Simple Pistol Epic"
+      },
+      "AddonIndex": 1,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Simple Rifle Epic"
+      },
+      "AddonIndex": 2,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Pistol Epic"
+      },
+      "AddonIndex": 3,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "0498A2:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A86:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A84:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A81:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A7A:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A7D:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Rifle Epic"
+      },
+      "AddonIndex": 4,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "0498A2:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A86:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A83:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A82:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A87:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A7E:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Sniper Rifle Epic"
+      },
+      "AddonIndex": 5,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "0498A2:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A86:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A83:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A82:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A7C:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "164A7F:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Random Epic"
+      },
+      "AddonIndex": 6,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Random Pistol Epic"
+      },
+      "AddonIndex": 7,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Random Rifle Epic"
+      },
+      "AddonIndex": 8,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ]
+    }
+  ],
+  "Ammo": "01F66B:Fallout4.esm",
+  "Speed": 1.0,
+  "ReloadSpeed": 1.0,
+  "Reach": 1.0,
+  "MinRange": 256.0,
+  "MaxRange": 256.0,
+  "AttackDelay": 0.13,
+  "DamageOutOfRangeMult": 0.5,
+  "Flags": [
+    "CritEffectOnDeath",
+    "BoltAction"
+  ],
+  "Capacity": 6,
+  "AnimationType": "Gun",
+  "SecondaryDamage": 6.0,
+  "Weight": 3.5,
+  "Value": 30,
+  "BaseDamage": 61,
+  "AttackFailSound": "01DACD:Fallout4.esm",
+  "UnequipSound": "1526AC:Fallout4.esm",
+  "AnimationAttackSeconds": 0.3,
+  "ActionPointCost": 40.0,
+  "Stagger": "Small",
+  "Unknown3": 2139095039,
+  "ExtraData": {
+    "AnimationFireSeconds": 0.3,
+    "RumbleLeftMotorStrength": 0.8,
+    "RumbleRightMotorStrength": 0.5,
+    "RumbleDuration": 0.2,
+    "AnimationReloadSeconds": 10.0,
+    "SightedTransitionSeconds": 0.175,
+    "NumProjectiles": 1
+  },
+  "CritDamageMult": 2.0,
+  "CritChargeBonus": 1.0,
+  "ImpactDataSet": "004B37:Fallout4.esm",
+  "NpcAddAmmoList": "08E475:Fallout4.esm",
+  "AimModel": "029479:Fallout4.esm",
+  "Zoom": "04B246:Fallout4.esm",
+  "MajorFlags": [
+    "0x40000000"
+  ]
+}

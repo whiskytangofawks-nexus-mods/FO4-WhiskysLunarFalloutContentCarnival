@@ -1,0 +1,18 @@
+{
+  "FormKey": "000F37:RM_Mannequin_Raiders.esp",
+  "VersionControl": 10364,
+  "EditorID": "RM_MR_LLS_Armor_Cultist_headpart",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000F9A:RM_Mannequin_Raiders.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

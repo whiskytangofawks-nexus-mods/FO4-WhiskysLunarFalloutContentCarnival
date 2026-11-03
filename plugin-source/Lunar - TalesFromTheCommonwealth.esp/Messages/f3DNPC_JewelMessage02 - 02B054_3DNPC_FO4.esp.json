@@ -1,0 +1,15 @@
+{
+  "FormKey": "02B054:3DNPC_FO4.esp",
+  "EditorID": "f3DNPC_JewelMessage02",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "On June 28th, 1914, Archduke Franz Ferdinand of Austria, heir presumptive to the Austro-Hungarian throne, and his wife, Sophie, Duchess of Hohenberg, were shot dead in Sarajevo by Gavrilo Princip, one of a group of six assassins coordinated by Danilo Ilic, a Bosnian Serb and a member of the Black Hand secret society. \r\n\r\nWhile the assassination was dubbed by the press as \"The Shot Heard Round the World,\" there were actually multiple shots fired, killing both the Archduke and his wife.\r\n\r\nA sapphire ring that was worn by the Archduke's wife can be found in the private collection of Laura Fairline, collector of fine antiquities.\r\n"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Assassination of Franz Ferdinand"
+  },
+  "Flags": [
+    "MessageBox"
+  ]
+}

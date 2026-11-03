@@ -1,0 +1,153 @@
+{
+  "FormKey": "00224B:3DNPC_FO4.esp",
+  "MajorRecordFlagsRaw": 1073741828,
+  "EditorID": "f3DNPC_AudreyWalkingCane",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable",
+    "0x40000000"
+  ],
+  "ObjectBounds": {
+    "First": "-8, -10, 0",
+    "Second": "0, 59, 0"
+  },
+  "PreviewTransform": "020D51:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Walking Cane"
+  },
+  "Model": {
+    "File": "Weapons\\WalkingCane\\WalkingCane.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "EquipmentType": "013F42:Fallout4.esm",
+  "BlockBashImpactDataSet": "0A726B:Fallout4.esm",
+  "AlternateBlockMaterial": "0A726C:Fallout4.esm",
+  "Keywords": [
+    "023465:Fallout4.esm",
+    "04A0A4:Fallout4.esm",
+    "10C89B:Fallout4.esm",
+    "185D12:Fallout4.esm",
+    "1C9E79:Fallout4.esm",
+    "0F4AEA:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InstanceNaming": "0B9738:Fallout4.esm",
+  "AttachParentSlots": [
+    "05524C:Fallout4.esm",
+    "1E32C8:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Default"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "0E7C3E:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Standard"
+      },
+      "Keywords": [
+        "027FA2:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "0E7C3E:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Standard Epic"
+      },
+      "AddonIndex": 1,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "230314:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Simple"
+      },
+      "Keywords": [
+        "230300:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "0E7C3E:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Simple Epic"
+      },
+      "AddonIndex": 3,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ]
+    }
+  ],
+  "FirstPersonModel": {
+    "File": "Weapons\\WalkingCane\\WalkingCane_1.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Speed": 1.0,
+  "ReloadSpeed": 1.0,
+  "Reach": 0.8,
+  "MaxRange": 10.0,
+  "DamageOutOfRangeMult": -1.0,
+  "OnHit": "NoDismemberOrExplode",
+  "Flags": [
+    "CritEffectOnDeath",
+    "CannotDrop",
+    "NotPlayable"
+  ],
+  "AnimationType": "OneHandSword",
+  "SecondaryDamage": -107374180.0,
+  "Weight": 2.0,
+  "Value": 10,
+  "BaseDamage": 18,
+  "SoundLevel": "Quiet",
+  "AttackSound": "0C06D1:Fallout4.esm",
+  "EquipSound": "2498B0:Fallout4.esm",
+  "UnequipSound": "1526AC:Fallout4.esm",
+  "AnimationAttackSeconds": 1.409264,
+  "ActionPointCost": 20.0,
+  "Stagger": "Small",
+  "Unknown3": 2139095039,
+  "CritDamageMult": 2.0,
+  "CritChargeBonus": 1.0,
+  "ImpactDataSet": "0948FC:Fallout4.esm",
+  "MajorFlags": [
+    "NonPlayable",
+    "0x40000000"
+  ]
+}

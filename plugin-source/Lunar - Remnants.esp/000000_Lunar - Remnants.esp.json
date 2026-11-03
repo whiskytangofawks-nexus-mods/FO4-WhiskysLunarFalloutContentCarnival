@@ -1,0 +1,14 @@
+{
+  "ModKey": "Lunar - Remnants.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Stats": {
+      "NextFormID": 10480303
+    },
+    "Author": "Moonracer",
+    "INTV": "0x01000000"
+  }
+}

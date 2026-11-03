@@ -1,0 +1,53 @@
+{
+  "FormKey": "000F9A:RM_Mannequin_Raiders.esp",
+  "VersionControl": 10360,
+  "EditorID": "RM_MR_Mask",
+  "PreviewTransform": "239EBB:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Mannequin Mask"
+  },
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "RedMar_Mannequin_Raiders\\RM_MR_Mask_GO.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    },
+    "Female": {
+      "Model": {
+        "File": "RedMar_Mannequin_Raiders\\RM_MR_Mask_GO.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Headband",
+      "Eyes",
+      "Beard",
+      "Mouth"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Keywords": [
+    "10C418:Fallout4.esm",
+    "07820B:Fallout4.esm",
+    "1E5F73:Fallout4.esm",
+    "23D317:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "000F99:RM_Mannequin_Raiders.esp"
+    }
+  ],
+  "Value": 10,
+  "Weight": 3.0,
+  "ArmorRating": 1,
+  "Unused": "0x000000"
+}

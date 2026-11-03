@@ -1,0 +1,105 @@
+{
+  "FormKey": "0016AD:MFC2024_EndAlz_ShadyMotives.esm",
+  "MajorRecordFlagsRaw": 1073741824,
+  "EditorID": "VP24_PowerCrab",
+  "Fallout4MajorRecordFlags": [
+    "0x40000000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "VP24:SceneOnLoot",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "sceneToPlay",
+            "Object": "0020BE:MFC2024_EndAlz_ShadyMotives.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-39, -9, -8",
+    "Second": "24, 6, 11"
+  },
+  "PreviewTransform": "248AB2:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Power Crab"
+  },
+  "Model": {
+    "File": "Weapons\\PowerFist\\PowerFist.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "EquipmentType": "04334D:Fallout4.esm",
+  "AlternateBlockMaterial": "0774C1:Fallout4.esm",
+  "Keywords": [
+    "02405E:Fallout4.esm",
+    "05240E:Fallout4.esm",
+    "123880:Fallout4.esm",
+    "10C89B:Fallout4.esm",
+    "185D00:Fallout4.esm",
+    "1C9E79:Fallout4.esm",
+    "0F4AEA:Fallout4.esm",
+    "226453:Fallout4.esm",
+    "230326:Fallout4.esm",
+    "0020BB:MFC2024_EndAlz_ShadyMotives.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InstanceNaming": "0B9738:Fallout4.esm",
+  "AttachParentSlots": [
+    "05524C:Fallout4.esm",
+    "1E32C8:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Default"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "0016AC:MFC2024_EndAlz_ShadyMotives.esm",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "FirstPersonModel": {
+    "File": "Weapons\\PowerFist\\PowerFist_1.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Speed": 1.0,
+  "ReloadSpeed": 1.0,
+  "Reach": 0.8,
+  "MinRange": 2000.0,
+  "DamageOutOfRangeMult": -1.0,
+  "Flags": [
+    "CritEffectOnDeath"
+  ],
+  "SecondaryDamage": -107374180.0,
+  "Weight": 4.0,
+  "Value": 100,
+  "BaseDamage": 20,
+  "SoundLevel": "Quiet",
+  "AttackSound": "1277AE:Fallout4.esm",
+  "AttackFailSound": "0C06D1:Fallout4.esm",
+  "EquipSound": "1F425D:Fallout4.esm",
+  "UnequipSound": "1526AC:Fallout4.esm",
+  "AnimationAttackSeconds": 1.1179512,
+  "ActionPointCost": 35.0,
+  "Stagger": "Small",
+  "Unknown3": 2139095039,
+  "CritDamageMult": 2.0,
+  "CritChargeBonus": 1.0,
+  "ImpactDataSet": "21DDD2:Fallout4.esm",
+  "MajorFlags": [
+    "0x40000000"
+  ]
+}

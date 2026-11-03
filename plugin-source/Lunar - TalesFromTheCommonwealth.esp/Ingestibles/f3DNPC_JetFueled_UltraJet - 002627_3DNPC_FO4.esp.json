@@ -1,0 +1,66 @@
+{
+  "FormKey": "002627:3DNPC_FO4.esp",
+  "EditorID": "f3DNPC_JetFueled_UltraJet",
+  "ObjectBounds": {
+    "First": "-4, -5, 0",
+    "Second": "9, 2, 3"
+  },
+  "PreviewTransform": "248D61:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Jet Bomber Ultra"
+  },
+  "Keywords": [
+    "0A7296:Fallout4.esm",
+    "0F4AE7:Fallout4.esm",
+    "245F04:Fallout4.esm"
+  ],
+  "Model": {
+    "File": "Props\\Jet.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "PickUpSound": "249C45:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Slow Time and +150 max AP for 20 seconds."
+  },
+  "Weight": 0.1,
+  "Value": 67,
+  "Flags": [
+    "NoAutoCalc",
+    "FoodItem"
+  ],
+  "Addiction": "04BAE1:Fallout4.esm",
+  "AddictionChance": 0.15,
+  "ConsumeSound": "1C2059:Fallout4.esm",
+  "AddictionName": {
+    "TargetLanguage": "English",
+    "Value": "all Jet chems"
+  },
+  "Effects": [
+    {
+      "BaseEffect": "2466F3:Fallout4.esm",
+      "Data": {
+        "Magnitude": 150.0,
+        "Duration": 5
+      }
+    },
+    {
+      "BaseEffect": "248900:Fallout4.esm",
+      "Data": {
+        "Magnitude": 0.4,
+        "Duration": 20
+      }
+    },
+    {
+      "BaseEffect": "245F06:Fallout4.esm",
+      "Data": {
+        "Magnitude": 40.0
+      }
+    },
+    {
+      "BaseEffect": "249FF7:Fallout4.esm",
+      "Data": {}
+    }
+  ]
+}

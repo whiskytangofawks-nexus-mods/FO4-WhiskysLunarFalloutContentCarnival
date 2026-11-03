@@ -1,0 +1,33 @@
+{
+  "FormKey": "000FE5:RM_Mannequin_Raiders.esp",
+  "VersionControl": 10365,
+  "EditorID": "RM_MR_LLI_Armor_Cultist_Clothes",
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000FE6:RM_Mannequin_Raiders.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000FE7:RM_Mannequin_Raiders.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000FE8:RM_Mannequin_Raiders.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

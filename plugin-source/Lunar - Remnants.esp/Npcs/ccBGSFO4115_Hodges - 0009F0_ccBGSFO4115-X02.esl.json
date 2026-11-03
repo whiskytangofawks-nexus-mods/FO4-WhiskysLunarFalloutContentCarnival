@@ -1,0 +1,256 @@
+{
+  "FormKey": "0009F0:ccBGSFO4115-X02.esl",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 12460,
+  "EditorID": "ccBGSFO4115_Hodges",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "ObjectBounds": {
+    "First": "-41, -25, 0",
+    "Second": "41, 72, 86"
+  },
+  "Flags": [
+    "Female",
+    "AutoCalcStats"
+  ],
+  "Level": {
+    "MutagenObjectType": "PcLevelMult",
+    "LevelMult": 1.5
+  },
+  "CalcMinLevel": 10,
+  "CalcMaxLevel": 50,
+  "DispositionBase": 35,
+  "UseTemplateActors": "2312",
+  "Unknown": 5376,
+  "Factions": [
+    {
+      "Faction": "0035DE:Fallout4.esm"
+    },
+    {
+      "Faction": "0342D0:Fallout4.esm"
+    },
+    {
+      "Faction": "035E9A:Fallout4.esm",
+      "Rank": -1
+    },
+    {
+      "Faction": "198846:Fallout4.esm"
+    }
+  ],
+  "DefaultTemplate": "0DE969:Fallout4.esm",
+  "TemplateActors": {
+    "SpellListTemplate": "0DE969:Fallout4.esm",
+    "InventoryTemplate": "00002A:ccOTMFO4001-Remnants.esl",
+    "AttackDataTemplate": "0DE969:Fallout4.esm"
+  },
+  "Race": "013746:Fallout4.esm",
+  "AttackRace": "013746:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "1C346F:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "05859B:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "0585A6:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "22D0F8:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "00000A:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "00003D:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    }
+  ],
+  "Aggression": "Aggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsFriendsAndAllies",
+  "AggroRadiusBehaviorEnabled": true,
+  "AggroRadiusAttack": 1024,
+  "Class": "20F487:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Hodges"
+  },
+  "CalculatedHealth": 85,
+  "GearedUpWeapons": 1,
+  "HeadParts": [
+    "144A9A:Fallout4.esm",
+    "144A9B:Fallout4.esm"
+  ],
+  "HairColor": "19EE5D:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "NAM7": 0.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.3333,
+    "Muscular": 0.3333,
+    "Fat": 0.3333
+  },
+  "SoundLevel": "Normal",
+  "DefaultOutfit": "0000FA:ccOTMFO4001-Remnants.esl",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "HeadTexture": "03C655:Fallout4.esm",
+  "TextureLighting": "#D1C9C0",
+  "Morphs": [
+    {
+      "Key": 921646383,
+      "Value": 1.0
+    },
+    {
+      "Key": 921646660,
+      "Value": 1.0
+    },
+    {
+      "Key": 921646707,
+      "Value": 1.0
+    },
+    {
+      "Key": 921646672,
+      "Value": 1.0
+    }
+  ],
+  "FaceTintingLayers": [
+    {
+      "DataType": "ValueAndColor",
+      "Index": 1168,
+      "Value": 1.0,
+      "Color": "#00D1C9C0",
+      "TemplateColorIndex": 1160
+    },
+    {
+      "DataType": "Value",
+      "Index": 1239,
+      "Value": 1.0,
+      "TENDDataTypeState": [
+        "Break0"
+      ]
+    },
+    {
+      "DataType": "ValueAndColor",
+      "Index": 1320,
+      "Value": 0.29,
+      "Color": "#005A1214",
+      "TemplateColorIndex": 1332
+    }
+  ],
+  "FaceMorphs": [
+    {
+      "Index": 58,
+      "Position": "0.19999999, -0.099999994, 0"
+    },
+    {
+      "Index": 59,
+      "Position": "0, 0.39999998, 0"
+    },
+    {
+      "Index": 10062,
+      "Position": "0, -0.099999994, 0",
+      "Rotation": "0.26999998, 0, 0",
+      "Scale": 0.24
+    },
+    {
+      "Index": 10063,
+      "Position": "0, 0.099999994, 0"
+    },
+    {
+      "Index": 100000,
+      "Position": "0.19999999, -0.29999998, 0"
+    },
+    {
+      "Index": 100001,
+      "Position": "0.099999994, 0.099999994, 0"
+    },
+    {
+      "Index": 100003,
+      "Position": "0, 0.04, 0"
+    },
+    {
+      "Index": 100004,
+      "Position": "0, -0.099999994, 0.19999999"
+    },
+    {
+      "Index": 100005,
+      "Position": "0, 0.099999994, 0",
+      "Scale": 0.099999994
+    },
+    {
+      "Index": 100008,
+      "Position": "-0.19999999, 0, 0"
+    },
+    {
+      "Index": 100009,
+      "Position": "0.099999994, 0, 0"
+    },
+    {
+      "Index": 100010,
+      "Position": "0.19999999, 0, 0"
+    },
+    {
+      "Index": 100025,
+      "Scale": -0.41
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

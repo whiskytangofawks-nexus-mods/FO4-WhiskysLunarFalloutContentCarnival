@@ -1,0 +1,47 @@
+{
+  "FormKey": "0004D4:ccOTMFO4001-Remnants.esl",
+  "VersionControl": 12460,
+  "EditorID": "ccOTMFO4001_co_ColonelUniform_Lining_Torso_Lighter2",
+  "Components": [
+    {
+      "Component": "01FAA5:Fallout4.esm",
+      "Count": 7
+    },
+    {
+      "Component": "01FAA1:Fallout4.esm",
+      "Count": 8
+    },
+    {
+      "Component": "01FAB9:Fallout4.esm",
+      "Count": 5
+    },
+    {
+      "Component": "01FA9D:Fallout4.esm",
+      "Count": 6
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Unknown1": "0x000000",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "HasPerk",
+        "ParameterOneRecord": "04B256:Fallout4.esm",
+        "ParameterOneNumber": 307798
+      }
+    }
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

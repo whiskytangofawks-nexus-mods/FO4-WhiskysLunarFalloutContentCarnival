@@ -1,0 +1,16 @@
+{
+  "FormKey": "000F9E:RM_Mannequin_Raiders.esp",
+  "VersionControl": 10364,
+  "EditorID": "RM_MR_Mannequinweird04_Static",
+  "ObjectBounds": {
+    "First": "-117, -28, -117",
+    "Second": "117, 28, 117"
+  },
+  "Model": {
+    "File": "RedMar_Mannequin_Raiders\\RM_MR_MannequinWeird_04.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

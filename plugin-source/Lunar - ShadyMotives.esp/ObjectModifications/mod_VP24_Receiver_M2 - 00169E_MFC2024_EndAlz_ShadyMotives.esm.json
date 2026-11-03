@@ -1,0 +1,67 @@
+{
+  "MutagenObjectType": "WeaponModification",
+  "FormKey": "00169E:MFC2024_EndAlz_ShadyMotives.esm",
+  "EditorID": "mod_VP24_Receiver_M2",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Optimized Capacitor"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Superior damage."
+  },
+  "Model": {
+    "File": "VP24\\HeavyWeapon\\VP24_WeaponMain.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "AttachPoint": "024004:Fallout4.esm",
+  "AttachParentSlots": [
+    "02249D:Fallout4.esm",
+    "04B6E1:Fallout4.esm",
+    "149CA8:Fallout4.esm",
+    "05D4D7:Fallout4.esm"
+  ],
+  "TargetOmodKeywords": [
+    "0016A8:MFC2024_EndAlz_ShadyMotives.esm"
+  ],
+  "LooseMod": "00168C:MFC2024_EndAlz_ShadyMotives.esm",
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Weapon+Property>",
+      "Property": "MaxRange",
+      "Value": 15.0,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Weapon+Property>",
+      "Property": "MinRange",
+      "Value": 11.0,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Weapon+Property>",
+      "Property": "Weight",
+      "Value": 0.15,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Weapon+Property>",
+      "Property": "AttackDamage",
+      "Value": 0.5,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Weapon+Property>",
+      "Property": "Value",
+      "Value": 0.55,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Weapon+Property>",
+      "Property": "Keywords",
+      "Record": "163040:Fallout4.esm",
+      "Value": 342,
+      "FunctionType": "Add"
+    }
+  ]
+}

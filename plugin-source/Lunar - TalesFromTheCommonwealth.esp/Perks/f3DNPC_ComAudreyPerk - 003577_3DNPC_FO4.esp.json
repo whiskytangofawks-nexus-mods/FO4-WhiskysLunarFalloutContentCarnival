@@ -1,0 +1,31 @@
+{
+  "FormKey": "003577:3DNPC_FO4.esp",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "f3DNPC_ComAudreyPerk",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Social Climber"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Thanks to your relationship with Audrey, you are 20% more likely to pass a charisma check."
+  },
+  "NumRanks": 1,
+  "Swf": "Components\\VaultBoys\\Perks\\Gift of Gab.swf",
+  "Effects": [
+    {
+      "MutagenObjectType": "PerkEntryPointModifyValue",
+      "PerkEntryID": 1,
+      "EntryPoint": "ModCharismaChallengeChance",
+      "PerkConditionTabCount": 2,
+      "Modification": "Multiply",
+      "Value": 1.2
+    }
+  ],
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

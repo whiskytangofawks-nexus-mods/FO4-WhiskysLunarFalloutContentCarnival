@@ -1,0 +1,55 @@
+{
+  "FormKey": "0030B3:3DNPC_FO4.esp",
+  "EditorID": "f3DNPC_EastBoston_VendorChestCrash",
+  "Model": {
+    "File": "Markers\\EditorMarkers\\ContainerMarker.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Items": [
+    {
+      "Item": {
+        "Item": "091FDE:Fallout4.esm",
+        "Count": 4
+      }
+    },
+    {
+      "Item": {
+        "Item": "1338EA:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "000007:3DNPC-eXoPatch.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "000008:3DNPC-eXoPatch.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "000009:3DNPC-eXoPatch.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "00000A:3DNPC-eXoPatch.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "00000B:3DNPC-eXoPatch.esp",
+        "Count": 1
+      }
+    }
+  ],
+  "Flags": [
+    "Respawns"
+  ]
+}

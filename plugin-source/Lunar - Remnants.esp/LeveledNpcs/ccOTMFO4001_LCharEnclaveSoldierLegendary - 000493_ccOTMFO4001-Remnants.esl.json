@@ -1,0 +1,70 @@
+{
+  "FormKey": "000493:ccOTMFO4001-Remnants.esl",
+  "VersionControl": 12460,
+  "EditorID": "ccOTMFO4001_LCharEnclaveSoldierLegendary",
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "00001C:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 12,
+        "Reference": "000118:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 22,
+        "Reference": "000487:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 30,
+        "Reference": "000488:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 40,
+        "Reference": "000489:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 55,
+        "Reference": "00048A:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 70,
+        "Reference": "00048B:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 85,
+        "Reference": "00048C:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 100,
+        "Reference": "00048D:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "FormKey": "000005:ShadyMotives-eXoPatch.esp",
+  "MajorRecordFlagsRaw": 8388608,
+  "EditorID": "eXoVP24_ASAMMarker",
+  "Fallout4MajorRecordFlags": [
+    "0x800000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "eXo:VP24:ASAMMarkerScript"
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-18, -20, 0",
+    "Second": "18, 18, 16"
+  },
+  "Model": {
+    "File": "MarkerX.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MarkerColor": "#00A918E7",
+  "Flags": [],
+  "MajorFlags": [
+    "IsMarker"
+  ]
+}

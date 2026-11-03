@@ -1,0 +1,32 @@
+{
+  "FormKey": "0004D3:ccOTMFO4001-Remnants.esl",
+  "VersionControl": 12460,
+  "EditorID": "ccOTMFO4001_co_ColonelUniform_Lining_Torso_Lighter1",
+  "Components": [
+    {
+      "Component": "01FA9D:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "01FAA5:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FAB9:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FAA1:Fallout4.esm",
+      "Count": 4
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

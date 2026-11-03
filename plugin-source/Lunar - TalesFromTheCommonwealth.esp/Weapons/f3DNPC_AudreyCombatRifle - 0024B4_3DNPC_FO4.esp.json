@@ -1,0 +1,511 @@
+{
+  "FormKey": "0024B4:3DNPC_FO4.esp",
+  "MajorRecordFlagsRaw": 1073741828,
+  "EditorID": "f3DNPC_AudreyCombatRifle",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable",
+    "0x40000000"
+  ],
+  "PreviewTransform": "031C16:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Audrey's Combat Rifle"
+  },
+  "Model": {
+    "File": "Weapons\\HandMade\\Recievers\\DummyReciever.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "EquipmentType": "013F45:Fallout4.esm",
+  "BlockBashImpactDataSet": "123EE5:Fallout4.esm",
+  "PickUpSound": "034923:Fallout4.esm",
+  "PutDownSound": "01F5C3:Fallout4.esm",
+  "Keywords": [
+    "092A86:Fallout4.esm",
+    "04A0A1:Fallout4.esm",
+    "0464EF:Fallout4.esm",
+    "0B9560:Fallout4.esm",
+    "03ADB4:Fallout4.esm",
+    "10C485:Fallout4.esm",
+    "0F4AEA:Fallout4.esm",
+    "12779C:Fallout4.esm",
+    "1790F7:Fallout4.esm",
+    "1B4687:Fallout4.esm",
+    "1C9E78:Fallout4.esm",
+    "24A0D7:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InstanceNaming": "2377CF:Fallout4.esm",
+  "AttachParentSlots": [
+    "024004:Fallout4.esm",
+    "1E32C8:Fallout4.esm",
+    "24A0D8:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Default"
+      },
+      "Includes": [
+        {
+          "Mod": "0A7679:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0A767E:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0A7684:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1483D6:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0DF42F:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "04F21D:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Simple Rifle"
+      },
+      "Keywords": [
+        "1642A7:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "0A7679:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0A767E:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0A7684:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1483D6:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0DF42F:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "04F21D:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Random"
+      },
+      "Keywords": [
+        "1642A6:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "1790EC:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790E4:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790E1:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790E5:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790EF:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790E9:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Short Rifle (Semi-Auto)"
+      },
+      "Keywords": [
+        "0D9C98:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "0A7679:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0A767E:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0A7684:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1483D6:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0DF42F:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "04F21D:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Rifle (Semi-Auto)"
+      },
+      "Keywords": [
+        "0CF793:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "0A7679:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0A767D:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0A767B:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1483D6:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0DF42F:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "04F21D:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Rifle (Auto)"
+      },
+      "Keywords": [
+        "0CF795:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "148373:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0A767D:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0A767B:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1483D6:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0DF42F:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "04F21D:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Sniper Rifle (Semi-Auto)"
+      },
+      "Keywords": [
+        "0CF797:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "14837F:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0A767D:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "0A767B:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1483D6:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "14841B:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "04F21D:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Simple Epic"
+      },
+      "AddonIndex": 1,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Random Epic"
+      },
+      "AddonIndex": 2,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Short Rifle (Semi-Auto) Epic"
+      },
+      "AddonIndex": 3,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "1790EE:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790E4:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790E3:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790E7:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790F2:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790EA:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Rifle (Semi-Auto) Epic"
+      },
+      "AddonIndex": 4,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "1790EE:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790E4:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790E2:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790E5:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790EF:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790EA:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Rifle (Auto) Epic"
+      },
+      "AddonIndex": 5,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "1790ED:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790E4:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790E2:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790E6:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790F2:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790E9:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Sniper Rifle (Semi-Auto) Epic"
+      },
+      "AddonIndex": 6,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "1790EE:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790E4:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790E2:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790E7:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790F1:Fallout4.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "1790EB:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "Ammo": "01F66A:Fallout4.esm",
+  "Speed": 1.0,
+  "ReloadSpeed": 1.0,
+  "Reach": 1.0,
+  "MinRange": 256.0,
+  "MaxRange": 256.0,
+  "AttackDelay": 0.3,
+  "DamageOutOfRangeMult": 0.5,
+  "Flags": [
+    "CritEffectOnDeath",
+    "CannotDrop",
+    "NotPlayable"
+  ],
+  "Capacity": 20,
+  "AnimationType": "Gun",
+  "SecondaryDamage": 4.0,
+  "Weight": 7.0,
+  "Value": 75,
+  "BaseDamage": 40,
+  "AttackFailSound": "01DACD:Fallout4.esm",
+  "UnequipSound": "1526AC:Fallout4.esm",
+  "AnimationAttackSeconds": 1.0,
+  "ActionPointCost": 25.0,
+  "Stagger": "Medium",
+  "Unknown3": 2139095039,
+  "ExtraData": {
+    "AnimationFireSeconds": 1E-05,
+    "RumbleLeftMotorStrength": 0.8,
+    "RumbleRightMotorStrength": 0.8,
+    "RumbleDuration": 0.2,
+    "AnimationReloadSeconds": 3.466677,
+    "SightedTransitionSeconds": 0.2,
+    "NumProjectiles": 1
+  },
+  "CritDamageMult": 2.0,
+  "CritChargeBonus": 1.0,
+  "ImpactDataSet": "004B37:Fallout4.esm",
+  "NpcAddAmmoList": "0E0303:Fallout4.esm",
+  "AimModel": "0E0302:Fallout4.esm",
+  "Zoom": "04B246:Fallout4.esm",
+  "MajorFlags": [
+    "NonPlayable",
+    "0x40000000"
+  ]
+}

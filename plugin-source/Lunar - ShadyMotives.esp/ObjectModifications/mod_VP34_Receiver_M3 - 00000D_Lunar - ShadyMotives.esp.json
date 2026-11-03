@@ -1,0 +1,73 @@
+{
+  "MutagenObjectType": "WeaponModification",
+  "FormKey": "00000D:Lunar - ShadyMotives.esp",
+  "EditorID": "mod_VP34_Receiver_M3",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Overcharged Capacitor"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Incredible damage."
+  },
+  "Model": {
+    "File": "VP24\\HeavyWeapon\\VP24_WeaponMain.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "AttachPoint": "024004:Fallout4.esm",
+  "AttachParentSlots": [
+    "02249D:Fallout4.esm",
+    "04B6E1:Fallout4.esm",
+    "149CA8:Fallout4.esm",
+    "05D4D7:Fallout4.esm"
+  ],
+  "TargetOmodKeywords": [
+    "0016A8:MFC2024_EndAlz_ShadyMotives.esm"
+  ],
+  "LooseMod": "00000E:Lunar - ShadyMotives.esp",
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Weapon+Property>",
+      "Property": "AttackActionPointCost",
+      "Value": -0.1,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Weapon+Property>",
+      "Property": "MaxRange",
+      "Value": 18.0,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Weapon+Property>",
+      "Property": "MinRange",
+      "Value": 14.0,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Weapon+Property>",
+      "Property": "Weight",
+      "Value": 0.5,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Weapon+Property>",
+      "Property": "AttackDamage",
+      "Value": 1.0,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFloatProperty<Weapon+Property>",
+      "Property": "Value",
+      "Value": 0.9,
+      "FunctionType": "MultAndAdd"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Weapon+Property>",
+      "Property": "Keywords",
+      "Record": "3EC17F:LunarFalloutOverhaul.esp",
+      "Value": 342,
+      "FunctionType": "Add"
+    }
+  ]
+}

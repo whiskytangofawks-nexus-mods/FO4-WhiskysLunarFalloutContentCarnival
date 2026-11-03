@@ -1,0 +1,18 @@
+{
+  "FormKey": "000F89:RM_Mannequin_Raiders.esp",
+  "VersionControl": 10364,
+  "EditorID": "RM_MR_LCharCultist_Ranged",
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000F87:RM_Mannequin_Raiders.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

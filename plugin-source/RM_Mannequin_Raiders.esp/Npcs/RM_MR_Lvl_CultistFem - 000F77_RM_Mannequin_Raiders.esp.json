@@ -1,0 +1,308 @@
+{
+  "FormKey": "000F77:RM_Mannequin_Raiders.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 10364,
+  "EditorID": "RM_MR_Lvl_CultistFem",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "ObjectBounds": {
+    "First": "-22, -14, 0",
+    "Second": "22, 14, 128"
+  },
+  "Flags": [
+    "Female",
+    "Respawn",
+    "AutoCalcStats"
+  ],
+  "XpValueOffset": 16,
+  "Level": {
+    "MutagenObjectType": "PcLevelMult",
+    "LevelMult": 1.0
+  },
+  "CalcMinLevel": 1,
+  "CalcMaxLevel": 25,
+  "DispositionBase": 35,
+  "UseTemplateActors": "8127",
+  "Factions": [
+    {
+      "Faction": "01CBED:Fallout4.esm"
+    }
+  ],
+  "Voice": "000FCC:RM_Mannequin_Raiders.esp",
+  "DefaultTemplate": "000F78:RM_Mannequin_Raiders.esp",
+  "TemplateActors": {
+    "TraitTemplate": "000FD8:RM_Mannequin_Raiders.esp",
+    "StatsTemplate": "000F78:RM_Mannequin_Raiders.esp",
+    "FactionsTemplate": "000F78:RM_Mannequin_Raiders.esp",
+    "SpellListTemplate": "000F78:RM_Mannequin_Raiders.esp",
+    "AiDataTemplate": "000F78:RM_Mannequin_Raiders.esp",
+    "AiPackagesTemplate": "000F78:RM_Mannequin_Raiders.esp",
+    "BaseDataTemplate": "000F78:RM_Mannequin_Raiders.esp",
+    "InventoryTemplate": "000F78:RM_Mannequin_Raiders.esp",
+    "ScriptTemplate": "000F78:RM_Mannequin_Raiders.esp",
+    "DefPackListTemplate": "000F78:RM_Mannequin_Raiders.esp",
+    "AttackDataTemplate": "000F78:RM_Mannequin_Raiders.esp",
+    "KeywordsTemplate": "000F78:RM_Mannequin_Raiders.esp"
+  },
+  "Race": "013746:Fallout4.esm",
+  "AttackRace": "013746:Fallout4.esm",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002CD:Fallout4.esm",
+      "Value": 30.0
+    },
+    {
+      "ActorValue": "0002CC:Fallout4.esm",
+      "Value": 15.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 70.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm",
+      "Value": 5.0
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm",
+      "Value": 7.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm",
+      "Value": 3.0
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 5.0
+    },
+    {
+      "ActorValue": "0002C2:Fallout4.esm",
+      "Value": 6.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 5.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 10.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "0585A4:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "22D0F8:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "000F9B:RM_Mannequin_Raiders.esp",
+        "Count": 1
+      }
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Assistance": "HelpsAllies",
+  "AggroRadiusBehaviorEnabled": true,
+  "AggroRadiusWarn": 1024,
+  "AggroRadiusWarnOrAttack": 512,
+  "AggroRadiusAttack": 128,
+  "Packages": [
+    "000F96:RM_Mannequin_Raiders.esp"
+  ],
+  "Class": "1CD0A9:Fallout4.esm",
+  "CalculatedHealth": 110,
+  "CalculatedActionPoints": 50,
+  "GearedUpWeapons": 1,
+  "Unused": 63,
+  "HairColor": "19EE60:Fallout4.esm",
+  "CombatStyle": "047165:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "NAM7": 0.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 3.4028235E+38,
+    "Muscular": 3.4028235E+38,
+    "Fat": 3.4028235E+38
+  },
+  "SoundLevel": "Normal",
+  "DefaultOutfit": "000F38:RM_Mannequin_Raiders.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "HeadTexture": "10742F:Fallout4.esm",
+  "TextureLighting": "#F7EFEE",
+  "FaceMorphs": [
+    {
+      "Index": 0,
+      "Position": "0.21, -0.66, -0.2916321",
+      "Rotation": "0.16, 0, 0"
+    },
+    {
+      "Index": 1,
+      "Position": "-0.060152892, -0.07727875, 0.21366045"
+    },
+    {
+      "Index": 2,
+      "Position": "-0.27448845, -0.15, 0.18937187"
+    },
+    {
+      "Index": 3,
+      "Position": "0.1, -0.22, -0.0065421658",
+      "Scale": -0.5
+    },
+    {
+      "Index": 4,
+      "Position": "0, 0, -0.18",
+      "Scale": -0.26
+    },
+    {
+      "Index": 5,
+      "Position": "0.77, -0.22520867, -0.04",
+      "Rotation": "0, -0.23, 0",
+      "Scale": -0.037229463
+    },
+    {
+      "Index": 6,
+      "Position": "-0.073363334, -0.38, -0.23999476"
+    },
+    {
+      "Index": 7,
+      "Position": "-0.15524209, 0.28742528, -0.26578537"
+    },
+    {
+      "Index": 8,
+      "Position": "-0.057338048, -0.20470375, -0.48",
+      "Scale": -0.2505644
+    },
+    {
+      "Index": 9,
+      "Position": "0.29, -0.24, -0.24712208",
+      "Scale": -0.29
+    },
+    {
+      "Index": 10,
+      "Position": "0.23, 0.06718952, -0.26327223",
+      "Scale": 0.09510871
+    },
+    {
+      "Index": 25,
+      "Position": "0, 0.08, -0.01887334",
+      "Scale": 0.20215744
+    },
+    {
+      "Index": 26,
+      "Position": "0.34, 0.07, -0.46"
+    },
+    {
+      "Index": 27,
+      "Position": "-0.10537209, 0.03525987, 0.036499243"
+    },
+    {
+      "Index": 62,
+      "Position": "-0.03197602, -0.28034535, 0.013056649"
+    },
+    {
+      "Index": 63,
+      "Position": "0, 0.19655438, -0.04066388"
+    },
+    {
+      "Index": 921646266,
+      "Position": "-0.007497765, 0.07, -0.24",
+      "Scale": -0.27203438
+    },
+    {
+      "Index": 921646267,
+      "Position": "0.11367038, 0.17698783, -0.026141446"
+    },
+    {
+      "Index": 921646268,
+      "Position": "0, 0.2529041, -0.27"
+    },
+    {
+      "Index": 921646269,
+      "Position": "0.24443263, 0.21, -0.27",
+      "Rotation": "0.23, 0, 0",
+      "Scale": 0.15825388
+    },
+    {
+      "Index": 921646270,
+      "Position": "0, 0, 0.0433362"
+    },
+    {
+      "Index": 921646271,
+      "Position": "0.22, -0.41, -0.1358442",
+      "Rotation": "0.21, 0, -0.2",
+      "Scale": 0.20043714
+    },
+    {
+      "Index": 921646272,
+      "Position": "0, 0.19682215, 0.022156779"
+    },
+    {
+      "Index": 921646273,
+      "Position": "-0.02, 0.051866762, 0.06650231",
+      "Rotation": "-0.10283219, 0, 0",
+      "Scale": 0.17423734
+    },
+    {
+      "Index": 921646274,
+      "Position": "0, -0.48, -0.024251381",
+      "Scale": -0.089518555
+    },
+    {
+      "Index": 921646275,
+      "Position": "-0.27, 0.33, -0.22",
+      "Rotation": "0.16, 0, 0",
+      "Scale": -0.14135948
+    },
+    {
+      "Index": 921646276,
+      "Position": "-0.22872183, 0.22701384, 0.019841248",
+      "Scale": 0.36
+    },
+    {
+      "Index": 921646277,
+      "Position": "0.2941562, -0.101854615, -0.10068486",
+      "Rotation": "0, 0, -0.08073116"
+    },
+    {
+      "Index": 921646278,
+      "Position": "0, -0.01, 0.19",
+      "Scale": 0.01
+    },
+    {
+      "Index": 921646279,
+      "Position": "0, 0.26, -0.044646427",
+      "Scale": -0.2
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

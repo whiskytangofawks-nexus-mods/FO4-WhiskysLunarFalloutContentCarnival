@@ -1,0 +1,106 @@
+{
+  "FormKey": "0001FC:ccOTMFO4001-Remnants.esl",
+  "VersionControl": 12460,
+  "EditorID": "ccOTMFO4001_ClothesColonelUniform",
+  "ObjectBounds": {
+    "First": "-12, -11, 0",
+    "Second": "12, 11, 6"
+  },
+  "PreviewTransform": "249526:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Colonel Uniform"
+  },
+  "ObjectEffect": "192193:Fallout4.esm",
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "CreationClub\\OTMFO4001\\Clothes\\ColonelUniform\\ColonelUniform_GO.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body",
+      "LeftHand",
+      "RightHand",
+      "TorsoUnderArmor",
+      "LeftArmUnderArmor",
+      "RightArmUnderArmor",
+      "LeftLegUnderArmor",
+      "RightLegUnderArmor",
+      "TorsoArmor",
+      "LeftArmArmor",
+      "RightArmArmor",
+      "LeftLegArmor",
+      "RightLegArmor"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Keywords": [
+    "07820B:Fallout4.esm",
+    "0004B2:ccOTMFO4001-Remnants.esl",
+    "20DE40:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InstanceNaming": "0004D7:ccOTMFO4001-Remnants.esl",
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0004DD:ccOTMFO4001-Remnants.esl"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0004FD:ccOTMFO4001-Remnants.esl"
+    }
+  ],
+  "Value": 200,
+  "Weight": 12.0,
+  "ArmorRating": 10,
+  "Unused": "0x000000",
+  "Resistances": [
+    {
+      "DamageType": "060A81:Fallout4.esm",
+      "Value": 10
+    },
+    {
+      "DamageType": "060A85:Fallout4.esm",
+      "Value": 25
+    }
+  ],
+  "AttachParentSlots": [
+    "20DE3E:Fallout4.esm",
+    "0004B9:ccOTMFO4001-Remnants.esl",
+    "022821:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "0004B6:ccOTMFO4001-Remnants.esl",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "Keywords": [
+        "20DE43:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "0004B6:ccOTMFO4001-Remnants.esl",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "20DE3F:Fallout4.esm",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ]
+}

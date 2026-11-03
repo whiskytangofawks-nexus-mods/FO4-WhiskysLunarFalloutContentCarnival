@@ -1,0 +1,15 @@
+{
+  "FormKey": "02B053:3DNPC_FO4.esp",
+  "EditorID": "f3DNPC_JewelMessage01",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Now it is done. Now the story ends. And there is no way to tell it. The art of fiction is dead. Reality has strangled invention. Only the utterly impossible, the inexpressibly fantastic, can ever be plausible again.\r\n\r\nIt's being hailed by many as \"The Shot Heard Round the World.\" But whatever moniker history gives it, it's safe to say Bobby Thomson's home run will be remembered for a very long time. Oddly enough, the fan who caught it hails not from Brooklyn or New York, but from Boston, and plans to sell the item at the local auction house this Friday."
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "The Giants Win the Pennant!"
+  },
+  "Flags": [
+    "MessageBox"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "FormKey": "0000AC:ccOTMFO4001-Remnants.esl",
+  "VersionControl": 12460,
+  "EditorID": "ccOTMFO4001_EnclaveCrateLoot01",
+  "ObjectBounds": {
+    "First": "-23, -54, 0",
+    "Second": "23, 54, 32"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Enclave Crate"
+  },
+  "Model": {
+    "File": "CreationClub\\OTMFO4001\\SetDressing\\Enclave\\EnclaveCrate01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Items": [
+    {
+      "Item": {
+        "Item": "03691B:Fallout4.esm",
+        "Count": 5
+      }
+    },
+    {
+      "Item": {
+        "Item": "0585A7:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "067396:Fallout4.esm",
+        "Count": 2
+      }
+    },
+    {
+      "Item": {
+        "Item": "07C70D:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "0A0F5B:Fallout4.esm",
+        "Count": 2
+      }
+    },
+    {
+      "Item": {
+        "Item": "0BF426:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "0CFD8A:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "1081B9:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "1BA1A9:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "21BF68:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Flags": [
+    "Respawns"
+  ],
+  "Keywords": [
+    "184462:Fallout4.esm"
+  ],
+  "OpenSound": "00020F:ccOTMFO4001-Remnants.esl",
+  "CloseSound": "000210:ccOTMFO4001-Remnants.esl"
+}
