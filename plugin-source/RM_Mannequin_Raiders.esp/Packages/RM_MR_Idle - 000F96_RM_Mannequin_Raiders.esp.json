@@ -59,12 +59,6 @@
       }
     },
     {
-      "Key": 12,
-      "Value": {
-        "MutagenObjectType": "PackageDataBool"
-      }
-    },
-    {
       "Key": 5,
       "Value": {
         "MutagenObjectType": "PackageDataBool",
@@ -100,6 +94,18 @@
       }
     },
     {
+      "Key": 10,
+      "Value": {
+        "MutagenObjectType": "PackageDataBool"
+      }
+    },
+    {
+      "Key": 12,
+      "Value": {
+        "MutagenObjectType": "PackageDataBool"
+      }
+    },
+    {
       "Key": 14,
       "Value": {
         "MutagenObjectType": "PackageDataBool",
@@ -107,13 +113,7 @@
       }
     },
     {
-      "Key": 10,
-      "Value": {
-        "MutagenObjectType": "PackageDataBool"
-      }
-    },
-    {
-      "Key": 22,
+      "Key": 16,
       "Value": {
         "MutagenObjectType": "PackageDataBool"
       }
@@ -132,7 +132,7 @@
       }
     },
     {
-      "Key": 16,
+      "Key": 22,
       "Value": {
         "MutagenObjectType": "PackageDataBool"
       }

@@ -2602,7 +2602,7 @@
       "Base": "14292A:Fallout4.esm",
       "MaterialSwap": "0D09C4:Fallout4.esm",
       "Position": "-6331.7334, -27616.703, 1594.9154",
-      "Rotation": "0, -0, 4.3069916"
+      "Rotation": "0, 0, 4.3069916"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2610,7 +2610,7 @@
       "VersionControl": 10364,
       "Base": "14F698:Fallout4.esm",
       "Position": "-6159.777, -27635.396, 1594.897",
-      "Rotation": "0, -0, 0.6338016"
+      "Rotation": "0, 0, 0.6338016"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2618,7 +2618,7 @@
       "VersionControl": 10364,
       "Base": "036CD5:Fallout4.esm",
       "Position": "-6221.402, -27485.438, 1594.897",
-      "Rotation": "0, -0, 2.0638056"
+      "Rotation": "0, 0, 2.0638056"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2626,7 +2626,7 @@
       "VersionControl": 10364,
       "Base": "036CD5:Fallout4.esm",
       "Position": "-6059.691, -27735.846, 1658.7074",
-      "Rotation": "0, -0, 1.353805"
+      "Rotation": "0, 0, 1.353805"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2634,7 +2634,7 @@
       "VersionControl": 10364,
       "Base": "036CD5:Fallout4.esm",
       "Position": "-6171.412, -27283.234, 1581.4994",
-      "Rotation": "0, -0, 1.0738033"
+      "Rotation": "0, 0, 1.0738033"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2642,7 +2642,7 @@
       "VersionControl": 10364,
       "Base": "036CD5:Fallout4.esm",
       "Position": "-6136.1836, -27375.572, 1581.4994",
-      "Rotation": "0, -0, 1.353805"
+      "Rotation": "0, 0, 1.353805"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2650,7 +2650,7 @@
       "VersionControl": 10364,
       "Base": "14F698:Fallout4.esm",
       "Position": "-6307.055, -27099.586, 1594.4668",
-      "Rotation": "0, -0, 1.6738015"
+      "Rotation": "0, 0, 1.6738015"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2658,7 +2658,7 @@
       "VersionControl": 10364,
       "Base": "14F698:Fallout4.esm",
       "Position": "-6382.919, -26858.541, 1659.8356",
-      "Rotation": "0, -0, 1.6738015"
+      "Rotation": "0, 0, 1.6738015"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -2666,7 +2666,7 @@
       "VersionControl": 10364,
       "Base": "22BC6C:Fallout4.esm",
       "Position": "-6121.7114, -27531.682, 1794.909",
-      "Rotation": "0, -0, 4.329996"
+      "Rotation": "0, 0, 4.329996"
     }
   ],
   "MajorFlags": [

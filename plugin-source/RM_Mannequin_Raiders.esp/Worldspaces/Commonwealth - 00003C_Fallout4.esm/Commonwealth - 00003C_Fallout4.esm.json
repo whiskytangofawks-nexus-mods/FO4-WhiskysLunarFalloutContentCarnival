@@ -70,7 +70,7 @@
         ],
         "Base": "000034:Fallout4.esm",
         "Position": "-5876.428, -27400.885, 1576.0023",
-        "Rotation": "0, -0, -1.8931857"
+        "Rotation": "0, 0, -1.8931857"
       },
       {
         "MutagenObjectType": "PlacedObject",
@@ -84,10 +84,10 @@
         "TeleportDestination": {
           "Door": "000866:RM_Mannequin_Raiders.esp",
           "Position": "-1190.9861, -2144.8994, 823.5866",
-          "Rotation": "0, -0, 3.141593"
+          "Rotation": "0, 0, 3.141593"
         },
         "Position": "-6320.505, -27613.203, 1595.355",
-        "Rotation": "0, -0, 1.1653987"
+        "Rotation": "0, 0, 1.1653987"
       },
       {
         "MutagenObjectType": "PlacedObject",
