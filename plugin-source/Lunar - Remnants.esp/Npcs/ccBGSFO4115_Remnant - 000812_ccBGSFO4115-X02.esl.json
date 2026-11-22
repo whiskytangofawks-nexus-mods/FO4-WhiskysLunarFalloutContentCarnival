@@ -80,6 +80,18 @@
   "Items": [
     {
       "Item": {
+        "Item": "00000A:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "00003D:ccOTMFO4001-Remnants.esl",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
         "Item": "05859B:Fallout4.esm",
         "Count": 1
       }
@@ -93,18 +105,6 @@
     {
       "Item": {
         "Item": "22D0F8:Fallout4.esm",
-        "Count": 1
-      }
-    },
-    {
-      "Item": {
-        "Item": "00000A:ccOTMFO4001-Remnants.esl",
-        "Count": 1
-      }
-    },
-    {
-      "Item": {
-        "Item": "00003D:ccOTMFO4001-Remnants.esl",
         "Count": 1
       }
     }

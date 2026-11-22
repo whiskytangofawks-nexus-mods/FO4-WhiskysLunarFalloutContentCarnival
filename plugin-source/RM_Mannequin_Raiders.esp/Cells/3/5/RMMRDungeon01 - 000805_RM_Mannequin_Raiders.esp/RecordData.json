@@ -11152,10 +11152,6 @@
       ]
     }
   ],
-  "Timestamp": 10371,
-  "UnknownGroupData": 1,
-  "PersistentTimestamp": 10371,
-  "PersistentUnknownGroupData": 1,
   "Persistent": [
     {
       "MutagenObjectType": "PlacedObject",
@@ -11659,13 +11655,13 @@
             "Properties": [
               {
                 "MutagenObjectType": "ScriptObjectProperty",
-                "Name": "ChainedMSG",
-                "Object": "0203F0:Fallout4.esm"
+                "Name": "ChainedFX",
+                "Object": "03E06B:Fallout4.esm"
               },
               {
                 "MutagenObjectType": "ScriptObjectProperty",
-                "Name": "ChainedFX",
-                "Object": "03E06B:Fallout4.esm"
+                "Name": "ChainedMSG",
+                "Object": "0203F0:Fallout4.esm"
               },
               {
                 "MutagenObjectType": "ScriptObjectProperty",
@@ -11674,8 +11670,8 @@
               },
               {
                 "MutagenObjectType": "ScriptObjectProperty",
-                "Name": "UnchainMeMSG",
-                "Object": "0203EF:Fallout4.esm"
+                "Name": "PlayerActivateDoorChained",
+                "Object": "19DDCE:Fallout4.esm"
               },
               {
                 "MutagenObjectType": "ScriptObjectProperty",
@@ -11684,8 +11680,8 @@
               },
               {
                 "MutagenObjectType": "ScriptObjectProperty",
-                "Name": "PlayerActivateDoorChained",
-                "Object": "19DDCE:Fallout4.esm"
+                "Name": "UnchainMeMSG",
+                "Object": "0203EF:Fallout4.esm"
               }
             ]
           }
@@ -11830,8 +11826,6 @@
       "Rotation": "0, 0, 1.5518053"
     }
   ],
-  "TemporaryTimestamp": 10371,
-  "TemporaryUnknownGroupData": 1,
   "Temporary": [
     {
       "MutagenObjectType": "PlacedObject",

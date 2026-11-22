@@ -1,0 +1,29 @@
+{
+  "ModKey": "Lunar - Remnants.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Author": "Moonracer",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "ccBGSFO4115-X02.esl",
+        "FileSize": 0
+      },
+      {
+        "Master": "ccOTMFO4001-Remnants.esl",
+        "FileSize": 0
+      },
+      {
+        "Master": "LunarFalloutOverhaul.esp",
+        "FileSize": 0
+      }
+    ],
+    "INTV": "0x01000000"
+  }
+}

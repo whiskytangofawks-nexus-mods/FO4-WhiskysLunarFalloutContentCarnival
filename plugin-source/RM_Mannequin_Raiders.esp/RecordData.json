@@ -6,10 +6,15 @@
       "Small"
     ],
     "Stats": {
-      "Version": 0.95,
-      "NextFormID": 4073
+      "Version": 0.95
     },
     "Author": "DEFAULT",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      }
+    ],
     "INTV": "0x01000000"
   }
 }

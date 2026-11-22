@@ -1,0 +1,28 @@
+{
+  "ModKey": "Lunar - ShadyMotives.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Author": "Lunar Patcher",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "MFC2024_EndAlz_ShadyMotives.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "LunarFalloutOverhaul.esp",
+        "FileSize": 0
+      },
+      {
+        "Master": "ShadyMotives-eXoPatch.esp",
+        "FileSize": 0
+      }
+    ]
+  }
+}

@@ -56,9 +56,6 @@
     "Regions": [
       "049BE0:Fallout4.esm"
     ],
-    "Timestamp": 10371,
-    "PersistentTimestamp": 10371,
-    "PersistentUnknownGroupData": 1,
     "Persistent": [
       {
         "MutagenObjectType": "PlacedObject",
@@ -118,6 +115,5 @@
       "Persistent",
       "0x40000"
     ]
-  },
-  "SubCellsTimestamp": 10371
+  }
 }
