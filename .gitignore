@@ -5,3 +5,5 @@
 !/plugin-source/
 !/plugin-source/**
 !/Whisky's\ Lunar\ Fallout\ Content\ Carnival.manifest.json
+!/.github/
+!/.github/**
