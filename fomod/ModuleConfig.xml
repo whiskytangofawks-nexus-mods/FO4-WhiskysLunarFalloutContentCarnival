@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+	<moduleName>Whisky's Lunar Fallout Content Carnival</moduleName>
+	<installSteps order="Explicit">
+		<installStep name="Patches">
+			<optionalFileGroups order="Explicit">
+				<group name="Patches" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Ashland Station">
+							<description>Lunar Fallout Overhaul balance for Ashland Station. Needs AshlandStationSettlement.esp.</description>
+							<files>
+								<file source="Lunar - Ashlands.esp" destination="Lunar - Ashlands.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="AshlandStationSettlement.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="CC Remnants">
+							<description>Lunar Fallout Overhaul balance for the Creation Club's Remnants content. Needs ccBGSFO4115-X02.esl, ccOTMFO4001-Remnants.esl, LunarFalloutOverhaul.esp.</description>
+							<files>
+								<file source="Lunar - Remnants.esp" destination="Lunar - Remnants.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="ccBGSFO4115-X02.esl" state="Active"/>
+												<fileDependency file="ccOTMFO4001-Remnants.esl" state="Active"/>
+												<fileDependency file="LunarFalloutOverhaul.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Fens Sheriffs Dept">
+							<description>Lunar Fallout Overhaul balance for The Bleachers 2's Fens Sheriffs Dept. The Bleachers 1 uses the same plugin name; this patch is not for it. Needs DLCRobot.esm, DLCCoast.esm, DLCworkshop02.esm, DLCNukaWorld.esm, DCGuard_Overhaul.esp, LunarFalloutOverhaul.esp.</description>
+							<files>
+								<file source="Lunar - DCGuard_Overhaul.esp" destination="Lunar - DCGuard_Overhaul.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCRobot.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+												<fileDependency file="DLCNukaWorld.esm" state="Active"/>
+												<fileDependency file="DCGuard_Overhaul.esp" state="Active"/>
+												<fileDependency file="LunarFalloutOverhaul.esp" state="Active"/>
+											</dependencies>
+											<type name="Optional"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Fourville">
+							<description>Lunar Fallout Overhaul balance for Fourville. Needs Vault4.esp.</description>
+							<files>
+								<file source="Lunar - Vault4.esp" destination="Lunar - Vault4.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Vault4.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Shady Motives">
+							<description>Lunar Fallout Overhaul balance for Shady Motives. Needs MFC2024_EndAlz_ShadyMotives.esm, LunarFalloutOverhaul.esp, ShadyMotives-eXoPatch.esp.</description>
+							<files>
+								<file source="Lunar - ShadyMotives.esp" destination="Lunar - ShadyMotives.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="MFC2024_EndAlz_ShadyMotives.esm" state="Active"/>
+												<fileDependency file="LunarFalloutOverhaul.esp" state="Active"/>
+												<fileDependency file="ShadyMotives-eXoPatch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Sim Settlements 2">
+							<description>Lunar Fallout Overhaul balance for Sim Settlements 2, chapters 1 to 3. Needs WorkshopFramework.esm, SS2.esm, SS2_XPAC_Chapter2.esm, SS2_XPAC_Chapter3.esm, SS2Extended.esp, LunarFalloutOverhaul.esp.</description>
+							<files>
+								<file source="Lunar - SS2.esp" destination="Lunar - SS2.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="WorkshopFramework.esm" state="Active"/>
+												<fileDependency file="SS2.esm" state="Active"/>
+												<fileDependency file="SS2_XPAC_Chapter2.esm" state="Active"/>
+												<fileDependency file="SS2_XPAC_Chapter3.esm" state="Active"/>
+												<fileDependency file="SS2Extended.esp" state="Active"/>
+												<fileDependency file="LunarFalloutOverhaul.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="South of the Sea (Atom's Storm)">
+							<description>Lunar Fallout Overhaul balance for South of the Sea. Needs DLCCoast.esm, SouthOfTheSea.esm, LunarFalloutOverhaul.esp, Lunar - PowerArmorRepairReqs.esp, SouthOfTheSea-Atomic.esp.</description>
+							<files>
+								<file source="Lunar - SotS.esp" destination="Lunar - SotS.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="SouthOfTheSea.esm" state="Active"/>
+												<fileDependency file="LunarFalloutOverhaul.esp" state="Active"/>
+												<fileDependency file="Lunar - PowerArmorRepairReqs.esp" state="Active"/>
+												<fileDependency file="SouthOfTheSea-Atomic.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Tales from the Commonwealth">
+							<description>Lunar Fallout Overhaul balance for Tales from the Commonwealth. Needs 3DNPC_FO4.esp, 3DNPC-eXoPatch.esp.</description>
+							<files>
+								<file source="Lunar - TalesFromTheCommonwealth.esp" destination="Lunar - TalesFromTheCommonwealth.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="3DNPC_FO4.esp" state="Active"/>
+												<fileDependency file="3DNPC-eXoPatch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="The Mannequin Cult">
+							<description>Lunar Fallout Overhaul balance for The Mannequin Cult. It replaces The Mannequin Cult's own plugin, so it must win over that mod.</description>
+							<files>
+								<file source="RM_Mannequin_Raiders.esp" destination="RM_Mannequin_Raiders.esp"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Trunk's Malfunction">
+							<description>Lunar Fallout Overhaul balance for Trunk's Malfunction. Needs MFC2023_EndAlz_Trunk.esm, LunarFalloutOverhaul.esp, Lunar - PowerArmorRepairReqs.esp.</description>
+							<files>
+								<file source="Lunar - TrunksMalfunction.esp" destination="Lunar - TrunksMalfunction.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="MFC2023_EndAlz_Trunk.esm" state="Active"/>
+												<fileDependency file="LunarFalloutOverhaul.esp" state="Active"/>
+												<fileDependency file="Lunar - PowerArmorRepairReqs.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+	</installSteps>
+</config>

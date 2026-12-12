@@ -1,3 +1,6 @@
 {"version":1,"steps":[
-{"compile":["Lunar - Ashlands.esp","Lunar - Remnants.esp","Lunar - ShadyMotives.esp","Lunar - TalesFromTheCommonwealth.esp","RM_Mannequin_Raiders.esp"]}
+{"compile":["Lunar - Ashlands.esp","Lunar - Remnants.esp","Lunar - ShadyMotives.esp","Lunar - TalesFromTheCommonwealth.esp","RM_Mannequin_Raiders.esp"]},
+{"copy":["fomod","Lunar - SotS.esp","Lunar - DCGuard_Overhaul.esp","Lunar - SS2.esp","Lunar - TrunksMalfunction.esp","Lunar - Vault4.esp"]},
+{"command":["zip","-q","-r","-X","-FS","${source}/release.zip","."]},
+{"fomod":true}
 ]}
