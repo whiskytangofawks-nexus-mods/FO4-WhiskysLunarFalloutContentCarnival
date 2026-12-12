@@ -1,0 +1,23 @@
+{
+"files": {
+"Lunar Fallout Overhaul": [416785],
+"Ashland Station": [319319, 322998],
+"The Fens Sheriff's Department - Bleachers 2": [384749, 384750],
+"Fourville": [396207],
+"Shady Motives": [401648],
+"Shady Motives - eXoPatch": [401623],
+"Workshop Framework": [413986],
+"Sim Settlements 2": [418019, 422002],
+"Sim Settlements 2 - Chapter 2": [418016, 422002],
+"Sim Settlements 2 - Chapter 3": [421999, 422002],
+"SS2 Extended": [417548],
+"South of the Sea - Atom's Storm": [330225],
+"South of the Sea - Atomic Embrace": [391796],
+"Power Armor Patchapalooza - Fix for Power Armor Repair Requirements": [393008],
+"Tales from the Commonwealth": [200023],
+"Tales from the Commonwealth - eXoPatch": [364255],
+"The Mannequin Cult": [178775],
+"Trunk's Malfunction": [401580]
+},
+"dlc": ["Automatron", "Far Harbor", "Contraptions Workshop", "Nuka World", "Enclave Remnants", "X-02 Power Armor"]
+}
