@@ -84,9 +84,9 @@ jobs:
           mod_id: ${{ env.mod_id }}
           file_id: ${{ env.file_id }}
           filename: ${{ env.zip }}
-          display_name: Content Carnival Installer
-          description: "Every patch on this page, with an installer. The requirements list the mods of every patch: each patch needs only its own, and the installer offers a patch only when its mods are active."
-          primary_mod_manager_download: true
+          display_name: ${{ env.name }}
+          description: ${{ env.description }}
+          primary_mod_manager_download: ${{ env.primary }}
           version: ${{ env.version }}
           changelog: ${{ github.event.release.body }}
           archive_existing_version: true
